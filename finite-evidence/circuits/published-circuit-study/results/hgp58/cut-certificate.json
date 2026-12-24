@@ -1,0 +1,442 @@
+{
+  "rank2_ratio": "58/21",
+  "rank2_integer": 3,
+  "general_two_qubit_integer": 2,
+  "weights": [
+    {
+      "hardware_cut": [
+        2
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        3
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        4
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        5
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        6
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        8
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        9
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        10
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        12
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        13
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        14
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        15
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        16
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        17
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        20
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        21
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        22
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        23
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        24
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        25
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        26
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        27
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        28
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        29
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        30
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        31
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        32
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        33
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        34
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        0,
+        1,
+        11,
+        18,
+        35
+      ],
+      "chi": 10,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        36
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        37
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        38
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        39
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        41
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        42
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        44
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        45
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        47
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        48
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        49
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        50
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        7,
+        19,
+        40,
+        43,
+        46,
+        51
+      ],
+      "chi": 12,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        52
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        53
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        54
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        55
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        56
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    },
+    {
+      "hardware_cut": [
+        57
+      ],
+      "chi": 2,
+      "weight": "1/42"
+    }
+  ],
+  "potentials": {
+    "58": "1/42",
+    "59": "1/42",
+    "60": "1/42",
+    "61": "1/42",
+    "62": "1/42",
+    "63": "1/42",
+    "64": "1/42",
+    "65": "1/42",
+    "66": "1/42",
+    "67": "1/42",
+    "68": "1/42",
+    "69": "1/42",
+    "70": "1/42",
+    "71": "1/42",
+    "72": "1/42",
+    "73": "1/42",
+    "74": "1/42",
+    "75": "1/42",
+    "76": "1/42",
+    "77": "1/42",
+    "78": "1/42",
+    "79": "1/42",
+    "80": "1/42",
+    "81": "1/42",
+    "82": "1/42",
+    "83": "1/42",
+    "84": "1/42",
+    "85": "1/42",
+    "86": "1/42",
+    "87": "1/42",
+    "88": "1/42",
+    "89": "1/42",
+    "90": "1/42",
+    "91": "1/42",
+    "92": "1/42",
+    "93": "1/42",
+    "94": "1/42",
+    "95": "1/42",
+    "96": "1/42",
+    "97": "1/42",
+    "98": "1/42",
+    "99": "1/42"
+  },
+  "candidate_count": 170,
+  "all_cuts_searched": false,
+  "candidate_scope": "data singletons; sampled balls/support neighborhoods; index and coordinate sweeps; 24 seeded cuts extended in index order, adding a site only if strictly more than half its neighbors are inside (ties stay outside before canonicalization)",
+  "best_matching_cut": {
+    "hardware_cut": [
+      0
+    ],
+    "data_cut": [
+      0
+    ],
+    "chi": 2,
+    "boundary_edges": 2,
+    "matching_capacity": 1,
+    "rank2_ratio": "2",
+    "general_edge_ratio": "1/2"
+  },
+  "rounding_repair": "0",
+  "definition_sha256": "ced912931fafc2928e5cea9bd7fbdc2db68ea8e7d92b95788ebf7564721004f4",
+  "script_sha256": "6fedd5d65d077fb2e9349f8531a794c12959a0cc0869e6792e99fa6a55e179cc",
+  "verification": {
+    "exact_rational_edge_inequalities": true,
+    "independent_dense_binary_ranks": true,
+    "doubled_weight_negative_control": true
+  },
+  "resources": {
+    "wall_seconds": 0.5373650840483606,
+    "cpu_seconds": 0.536421,
+    "peak_MiB": 88.71875,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

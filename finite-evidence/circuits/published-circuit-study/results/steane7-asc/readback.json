@@ -1,0 +1,86 @@
+{
+  "status": "pass",
+  "case": "steane7-asc",
+  "checks": {
+    "metrics": {
+      "total_quantum_depth": 8,
+      "CX_containing_depth": 6,
+      "two_qubit_depth": 6,
+      "gate_counts": {
+        "RX": 3,
+        "R": 3,
+        "CX": 24,
+        "MX": 3,
+        "M": 3
+      }
+    },
+    "instrument": {
+      "all_input_all_branch_Choi_isometry": true,
+      "direct_physical_branches": 64,
+      "branch_probability": "2^-6",
+      "exhaustive": true,
+      "wrong_output_rejected": true,
+      "redundant_syndromes": "all listed records tied to a signed independent basis",
+      "physical_data_locations_fixed": true,
+      "events": [
+        {
+          "layer": 7,
+          "site": 7,
+          "basis": "X",
+          "row": 0
+        },
+        {
+          "layer": 7,
+          "site": 8,
+          "basis": "X",
+          "row": 1
+        },
+        {
+          "layer": 7,
+          "site": 9,
+          "basis": "X",
+          "row": 2
+        },
+        {
+          "layer": 7,
+          "site": 10,
+          "basis": "Z",
+          "row": 3
+        },
+        {
+          "layer": 7,
+          "site": 11,
+          "basis": "Z",
+          "row": 4
+        },
+        {
+          "layer": 7,
+          "site": 12,
+          "basis": "Z",
+          "row": 5
+        }
+      ]
+    },
+    "cut": {
+      "exact_rational_edge_inequalities": true,
+      "independent_dense_binary_ranks": true,
+      "doubled_weight_negative_control": true
+    }
+  },
+  "script_sha256": "9861006b0ae18ec89baee08edb4398228a971dfdd0175c7a7466e5e94d5bd5f6",
+  "resources": {
+    "wall_seconds": 0.4512404161505401,
+    "cpu_seconds": 0.449987,
+    "peak_MiB": 31.9375,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

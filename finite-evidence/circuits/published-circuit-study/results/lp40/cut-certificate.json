@@ -1,0 +1,233 @@
+{
+  "rank2_ratio": "2",
+  "rank2_integer": 2,
+  "general_two_qubit_integer": 1,
+  "weights": [
+    {
+      "hardware_cut": [
+        19
+      ],
+      "chi": 2,
+      "weight": "2/63"
+    },
+    {
+      "hardware_cut": [
+        31
+      ],
+      "chi": 2,
+      "weight": "2/63"
+    },
+    {
+      "hardware_cut": [
+        9,
+        17,
+        33,
+        37,
+        57
+      ],
+      "chi": 6,
+      "weight": "1/63"
+    },
+    {
+      "hardware_cut": [
+        2,
+        6,
+        22,
+        30,
+        62
+      ],
+      "chi": 6,
+      "weight": "2/63"
+    },
+    {
+      "hardware_cut": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        24,
+        26,
+        32,
+        39,
+        44,
+        52,
+        64,
+        66
+      ],
+      "chi": 10,
+      "weight": "2/63"
+    },
+    {
+      "hardware_cut": [
+        1,
+        5,
+        12,
+        16,
+        21,
+        25,
+        28,
+        32,
+        34,
+        41,
+        45,
+        61,
+        72
+      ],
+      "chi": 10,
+      "weight": "2/63"
+    },
+    {
+      "hardware_cut": [
+        2,
+        9,
+        13,
+        15,
+        20,
+        22,
+        29,
+        35,
+        37,
+        42,
+        49,
+        69,
+        75
+      ],
+      "chi": 10,
+      "weight": "1/63"
+    },
+    {
+      "hardware_cut": [
+        0,
+        2,
+        13,
+        15,
+        17,
+        22,
+        29,
+        33,
+        35,
+        42,
+        53,
+        73,
+        75
+      ],
+      "chi": 10,
+      "weight": "1/63"
+    },
+    {
+      "hardware_cut": [
+        1,
+        3,
+        14,
+        16,
+        18,
+        23,
+        25,
+        34,
+        36,
+        43,
+        54,
+        74,
+        76
+      ],
+      "chi": 10,
+      "weight": "2/63"
+    },
+    {
+      "hardware_cut": [
+        0,
+        7,
+        11,
+        18,
+        20,
+        23,
+        27,
+        35,
+        38,
+        40,
+        47,
+        67,
+        78
+      ],
+      "chi": 10,
+      "weight": "2/63"
+    }
+  ],
+  "potentials": {
+    "0": "1/63",
+    "1": "2/63",
+    "2": "2/63",
+    "6": "2/63",
+    "12": "2/63",
+    "16": "2/63",
+    "18": "2/63",
+    "20": "1/63",
+    "22": "2/63",
+    "23": "2/63",
+    "25": "2/63",
+    "32": "2/63",
+    "34": "2/63",
+    "35": "2/63",
+    "46": "2/63",
+    "48": "2/63",
+    "49": "1/63",
+    "50": "2/63",
+    "51": "2/63",
+    "53": "1/63",
+    "55": "2/63",
+    "56": "2/63",
+    "57": "1/63",
+    "58": "2/63",
+    "59": "2/63",
+    "60": "2/63",
+    "63": "2/63",
+    "65": "2/63",
+    "68": "2/63",
+    "69": "1/63",
+    "70": "2/63",
+    "71": "2/63",
+    "73": "1/63",
+    "77": "2/63",
+    "79": "2/63"
+  },
+  "candidate_count": 182,
+  "all_cuts_searched": false,
+  "candidate_scope": "data singletons; sampled balls/support neighborhoods; index and coordinate sweeps; 24 seeded cuts extended in index order, adding a site only if strictly more than half its neighbors are inside (ties stay outside before canonicalization)",
+  "best_matching_cut": {
+    "hardware_cut": [
+      0
+    ],
+    "data_cut": [
+      0
+    ],
+    "chi": 2,
+    "boundary_edges": 4,
+    "matching_capacity": 1,
+    "rank2_ratio": "2",
+    "general_edge_ratio": "1/4"
+  },
+  "rounding_repair": "0",
+  "definition_sha256": "02142f3406820a23eb3aabcc8a774396955d9081c5c2660c0f7ebcd6a753695e",
+  "script_sha256": "6fedd5d65d077fb2e9349f8531a794c12959a0cc0869e6792e99fa6a55e179cc",
+  "verification": {
+    "exact_rational_edge_inequalities": true,
+    "independent_dense_binary_ranks": true,
+    "doubled_weight_negative_control": true
+  },
+  "resources": {
+    "wall_seconds": 0.5085329161956906,
+    "cpu_seconds": 0.508132,
+    "peak_MiB": 88.0,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "rank2_ratio": "11/5",
+  "rank2_integer": 3,
+  "general_two_qubit_integer": 2,
+  "weights": [
+    {
+      "hardware_cut": [
+        4
+      ],
+      "chi": 2,
+      "weight": "1/5"
+    },
+    {
+      "hardware_cut": [
+        0,
+        1,
+        25
+      ],
+      "chi": 2,
+      "weight": "1/5"
+    },
+    {
+      "hardware_cut": [
+        2,
+        3,
+        26
+      ],
+      "chi": 2,
+      "weight": "1/5"
+    },
+    {
+      "hardware_cut": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "chi": 5,
+      "weight": "1/5"
+    }
+  ],
+  "potentials": {
+    "27": "1/5",
+    "28": "1/5",
+    "29": "1/5",
+    "30": "1/5",
+    "31": "1/5"
+  },
+  "candidate_count": 176,
+  "all_cuts_searched": false,
+  "candidate_scope": "data singletons; sampled balls/support neighborhoods; index and coordinate sweeps; 24 seeded cuts extended in index order, adding a site only if strictly more than half its neighbors are inside (ties stay outside before canonicalization)",
+  "best_matching_cut": {
+    "hardware_cut": [
+      0
+    ],
+    "data_cut": [
+      0
+    ],
+    "chi": 2,
+    "boundary_edges": 2,
+    "matching_capacity": 1,
+    "rank2_ratio": "2",
+    "general_edge_ratio": "1/2"
+  },
+  "rounding_repair": "0",
+  "definition_sha256": "c3cf7e270f453167058b8331dbad1b9b3aa9a37a5aa08220edff887219a90326",
+  "script_sha256": "6fedd5d65d077fb2e9349f8531a794c12959a0cc0869e6792e99fa6a55e179cc",
+  "verification": {
+    "exact_rational_edge_inequalities": true,
+    "independent_dense_binary_ranks": true,
+    "doubled_weight_negative_control": true
+  },
+  "resources": {
+    "wall_seconds": 0.4953545406460762,
+    "cpu_seconds": 0.494975,
+    "peak_MiB": 86.890625,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

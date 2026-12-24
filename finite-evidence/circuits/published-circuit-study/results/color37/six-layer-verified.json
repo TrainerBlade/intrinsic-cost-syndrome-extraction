@@ -1,0 +1,253 @@
+{
+  "status": "pass",
+  "total_quantum_depth": 8,
+  "CX_containing_depth": 6,
+  "two_qubit_depth": 6,
+  "gate_counts": {
+    "RX": 18,
+    "R": 18,
+    "CX": 180,
+    "MX": 18,
+    "M": 18
+  },
+  "certificate": {
+    "all_input_all_branch_Choi_isometry": true,
+    "direct_physical_branches": 3,
+    "branch_probability": "2^-36",
+    "exhaustive": false,
+    "wrong_output_rejected": true,
+    "redundant_syndromes": "all listed records tied to a signed independent basis",
+    "physical_data_locations_fixed": true,
+    "events": [
+      {
+        "layer": 7,
+        "site": 37,
+        "basis": "X",
+        "row": 0
+      },
+      {
+        "layer": 7,
+        "site": 38,
+        "basis": "X",
+        "row": 1
+      },
+      {
+        "layer": 7,
+        "site": 39,
+        "basis": "X",
+        "row": 2
+      },
+      {
+        "layer": 7,
+        "site": 40,
+        "basis": "X",
+        "row": 3
+      },
+      {
+        "layer": 7,
+        "site": 41,
+        "basis": "X",
+        "row": 4
+      },
+      {
+        "layer": 7,
+        "site": 42,
+        "basis": "X",
+        "row": 5
+      },
+      {
+        "layer": 7,
+        "site": 43,
+        "basis": "X",
+        "row": 6
+      },
+      {
+        "layer": 7,
+        "site": 44,
+        "basis": "X",
+        "row": 7
+      },
+      {
+        "layer": 7,
+        "site": 45,
+        "basis": "X",
+        "row": 8
+      },
+      {
+        "layer": 7,
+        "site": 46,
+        "basis": "X",
+        "row": 9
+      },
+      {
+        "layer": 7,
+        "site": 47,
+        "basis": "X",
+        "row": 10
+      },
+      {
+        "layer": 7,
+        "site": 48,
+        "basis": "X",
+        "row": 11
+      },
+      {
+        "layer": 7,
+        "site": 49,
+        "basis": "X",
+        "row": 12
+      },
+      {
+        "layer": 7,
+        "site": 50,
+        "basis": "X",
+        "row": 13
+      },
+      {
+        "layer": 7,
+        "site": 51,
+        "basis": "X",
+        "row": 14
+      },
+      {
+        "layer": 7,
+        "site": 52,
+        "basis": "X",
+        "row": 15
+      },
+      {
+        "layer": 7,
+        "site": 53,
+        "basis": "X",
+        "row": 16
+      },
+      {
+        "layer": 7,
+        "site": 54,
+        "basis": "X",
+        "row": 17
+      },
+      {
+        "layer": 7,
+        "site": 55,
+        "basis": "Z",
+        "row": 18
+      },
+      {
+        "layer": 7,
+        "site": 56,
+        "basis": "Z",
+        "row": 19
+      },
+      {
+        "layer": 7,
+        "site": 57,
+        "basis": "Z",
+        "row": 20
+      },
+      {
+        "layer": 7,
+        "site": 58,
+        "basis": "Z",
+        "row": 21
+      },
+      {
+        "layer": 7,
+        "site": 59,
+        "basis": "Z",
+        "row": 22
+      },
+      {
+        "layer": 7,
+        "site": 60,
+        "basis": "Z",
+        "row": 23
+      },
+      {
+        "layer": 7,
+        "site": 61,
+        "basis": "Z",
+        "row": 24
+      },
+      {
+        "layer": 7,
+        "site": 62,
+        "basis": "Z",
+        "row": 25
+      },
+      {
+        "layer": 7,
+        "site": 63,
+        "basis": "Z",
+        "row": 26
+      },
+      {
+        "layer": 7,
+        "site": 64,
+        "basis": "Z",
+        "row": 27
+      },
+      {
+        "layer": 7,
+        "site": 65,
+        "basis": "Z",
+        "row": 28
+      },
+      {
+        "layer": 7,
+        "site": 66,
+        "basis": "Z",
+        "row": 29
+      },
+      {
+        "layer": 7,
+        "site": 67,
+        "basis": "Z",
+        "row": 30
+      },
+      {
+        "layer": 7,
+        "site": 68,
+        "basis": "Z",
+        "row": 31
+      },
+      {
+        "layer": 7,
+        "site": 69,
+        "basis": "Z",
+        "row": 32
+      },
+      {
+        "layer": 7,
+        "site": 70,
+        "basis": "Z",
+        "row": 33
+      },
+      {
+        "layer": 7,
+        "site": 71,
+        "basis": "Z",
+        "row": 34
+      },
+      {
+        "layer": 7,
+        "site": 72,
+        "basis": "Z",
+        "row": 35
+      }
+    ]
+  },
+  "choice": {
+    "search": "simulated annealing in the interleaved model",
+    "script": "six_layer_search.py",
+    "seed": 13
+  },
+  "definition_sha256": "de5463f0e937de3c9b56829941f1cafab12193d9d64b1a0b7496d70a45d70d22",
+  "schedule_sha256": "35cf3b910aaa50a4028478e7e98c9b54c61aba2119cf9b72fef4fee3c10c268c",
+  "script_sha256": "c377de09d6bfa814120259e90944716b2d2a34426213eca132cd8b09dfce2391",
+  "resources": {
+    "wall_seconds": 0.304,
+    "date": "2026-12-06"
+  },
+  "scope": "one CNOT per Tanner edge; six layers equal the maximum degree of the Tanner graph, so the schedule is optimal among schedules that apply a gate for every edge; Zhang et al. report six layers for this code"
+}

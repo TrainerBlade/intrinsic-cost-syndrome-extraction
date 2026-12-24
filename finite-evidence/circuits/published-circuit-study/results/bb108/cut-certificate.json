@@ -1,0 +1,96 @@
+{
+  "rank2_ratio": "2",
+  "rank2_integer": 2,
+  "general_two_qubit_integer": 1,
+  "weights": [
+    {
+      "hardware_cut": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "chi": 42,
+      "weight": "1/21"
+    }
+  ],
+  "potentials": {
+    "0": "1/21",
+    "1": "1/21",
+    "2": "1/21",
+    "3": "1/21",
+    "4": "1/21",
+    "5": "1/21",
+    "6": "1/21",
+    "7": "1/21",
+    "8": "1/21",
+    "9": "1/21",
+    "10": "1/21",
+    "11": "1/21",
+    "12": "1/21",
+    "13": "1/21",
+    "14": "1/21",
+    "15": "1/21",
+    "16": "1/21",
+    "17": "1/21",
+    "18": "1/21",
+    "19": "1/21",
+    "20": "1/21"
+  },
+  "candidate_count": 204,
+  "all_cuts_searched": false,
+  "candidate_scope": "data singletons; sampled balls/support neighborhoods; index and coordinate sweeps; 24 seeded cuts extended in index order, adding a site only if strictly more than half its neighbors are inside (ties stay outside before canonicalization)",
+  "best_matching_cut": {
+    "hardware_cut": [
+      0
+    ],
+    "data_cut": [
+      0
+    ],
+    "chi": 2,
+    "boundary_edges": 6,
+    "matching_capacity": 1,
+    "rank2_ratio": "2",
+    "general_edge_ratio": "1/6"
+  },
+  "rounding_repair": "0",
+  "definition_sha256": "3652ac417cb5587e89b91f8437d9f668ea0f7071f309246421ce225c59e83052",
+  "script_sha256": "6fedd5d65d077fb2e9349f8531a794c12959a0cc0869e6792e99fa6a55e179cc",
+  "verification": {
+    "exact_rational_edge_inequalities": true,
+    "independent_dense_binary_ranks": true,
+    "doubled_weight_negative_control": true
+  },
+  "resources": {
+    "wall_seconds": 3.551412083208561,
+    "cpu_seconds": 0.6482490000000001,
+    "peak_MiB": 90.703125,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

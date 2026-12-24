@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "case": "bb72-proxy",
+  "checks": {
+    "metrics": {
+      "total_quantum_depth": 37,
+      "CX_containing_depth": 35,
+      "two_qubit_depth": 35,
+      "gate_counts": {
+        "RX": 36,
+        "R": 324,
+        "CX": 2160,
+        "MX": 36,
+        "M": 36
+      }
+    },
+    "instrument": {
+      "all_input_all_branch_Choi_isometry": true,
+      "proxies_return_exactly_zero": true,
+      "clean_path_isometry_verified": true,
+      "missing_uncompute_rejected": true,
+      "wrong_output_rejected": true
+    },
+    "cut": {
+      "exact_rational_edge_inequalities": true,
+      "independent_dense_binary_ranks": true,
+      "doubled_weight_negative_control": true
+    }
+  },
+  "script_sha256": "9861006b0ae18ec89baee08edb4398228a971dfdd0175c7a7466e5e94d5bd5f6",
+  "resources": {
+    "wall_seconds": 0.5219654161483049,
+    "cpu_seconds": 0.518491,
+    "peak_MiB": 33.734375,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

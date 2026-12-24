@@ -1,0 +1,375 @@
+{
+  "rank2_ratio": "130/47",
+  "rank2_integer": 3,
+  "general_two_qubit_integer": 2,
+  "weights": [
+    {
+      "hardware_cut": [
+        0
+      ],
+      "chi": 2,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        1
+      ],
+      "chi": 2,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        3
+      ],
+      "chi": 2,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        7
+      ],
+      "chi": 2,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        14
+      ],
+      "chi": 2,
+      "weight": "2/47"
+    },
+    {
+      "hardware_cut": [
+        16
+      ],
+      "chi": 2,
+      "weight": "2/47"
+    },
+    {
+      "hardware_cut": [
+        17
+      ],
+      "chi": 2,
+      "weight": "2/47"
+    },
+    {
+      "hardware_cut": [
+        18
+      ],
+      "chi": 2,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        19
+      ],
+      "chi": 2,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        21
+      ],
+      "chi": 2,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        6,
+        12,
+        30,
+        39,
+        51
+      ],
+      "chi": 6,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        9,
+        15,
+        33,
+        41,
+        54
+      ],
+      "chi": 6,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        0,
+        2,
+        4,
+        12,
+        24,
+        36,
+        45,
+        63
+      ],
+      "chi": 8,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        1,
+        2,
+        5,
+        13,
+        25,
+        37,
+        46,
+        64
+      ],
+      "chi": 8,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        3,
+        4,
+        5,
+        15,
+        27,
+        38,
+        48,
+        65
+      ],
+      "chi": 8,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        6,
+        8,
+        10,
+        39,
+        66
+      ],
+      "chi": 6,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        7,
+        8,
+        11,
+        13,
+        31,
+        40,
+        52,
+        67
+      ],
+      "chi": 8,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        9,
+        10,
+        11,
+        41,
+        68
+      ],
+      "chi": 6,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        39,
+        42,
+        43,
+        44,
+        57,
+        59,
+        61,
+        72,
+        75,
+        78
+      ],
+      "chi": 16,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        19,
+        20,
+        23,
+        25,
+        26,
+        29,
+        31,
+        32,
+        35,
+        37,
+        40,
+        42,
+        43,
+        44,
+        58,
+        59,
+        62,
+        73,
+        76,
+        79
+      ],
+      "chi": 16,
+      "weight": "1/47"
+    },
+    {
+      "hardware_cut": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        24,
+        25,
+        26,
+        30,
+        31,
+        32,
+        36,
+        37,
+        39,
+        40,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        75,
+        76,
+        78,
+        79
+      ],
+      "chi": 16,
+      "weight": "1/47"
+    }
+  ],
+  "potentials": {
+    "39": "1/47",
+    "41": "1/47",
+    "42": "1/47",
+    "43": "1/47",
+    "44": "1/47",
+    "45": "1/47",
+    "46": "1/47",
+    "47": "2/47",
+    "48": "1/47",
+    "49": "2/47",
+    "50": "2/47",
+    "51": "1/47",
+    "52": "1/47",
+    "53": "2/47",
+    "54": "1/47",
+    "55": "2/47",
+    "56": "2/47",
+    "57": "1/47",
+    "58": "1/47",
+    "60": "1/47",
+    "63": "1/47",
+    "64": "1/47",
+    "65": "1/47",
+    "66": "1/47",
+    "67": "1/47",
+    "68": "1/47",
+    "69": "2/47",
+    "70": "2/47",
+    "71": "2/47",
+    "72": "1/47",
+    "73": "1/47",
+    "74": "1/47",
+    "75": "1/47",
+    "76": "1/47",
+    "77": "1/47",
+    "78": "1/47",
+    "79": "1/47",
+    "80": "1/47"
+  },
+  "candidate_count": 201,
+  "all_cuts_searched": false,
+  "candidate_scope": "data singletons; sampled balls/support neighborhoods; index and coordinate sweeps; 24 seeded cuts extended in index order, adding a site only if strictly more than half its neighbors are inside (ties stay outside before canonicalization)",
+  "best_matching_cut": {
+    "hardware_cut": [
+      0
+    ],
+    "data_cut": [
+      0
+    ],
+    "chi": 2,
+    "boundary_edges": 2,
+    "matching_capacity": 1,
+    "rank2_ratio": "2",
+    "general_edge_ratio": "1/2"
+  },
+  "rounding_repair": "0",
+  "definition_sha256": "0b91c44fb7abb9beb66b2fc9a6c2a5626aad1cef9f61ca2610e471c8324220ba",
+  "script_sha256": "6fedd5d65d077fb2e9349f8531a794c12959a0cc0869e6792e99fa6a55e179cc",
+  "verification": {
+    "exact_rational_edge_inequalities": true,
+    "independent_dense_binary_ranks": true,
+    "doubled_weight_negative_control": true
+  },
+  "resources": {
+    "wall_seconds": 0.5082678748294711,
+    "cpu_seconds": 0.507884,
+    "peak_MiB": 87.546875,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "rank2_ratio": "8/3",
+  "rank2_integer": 3,
+  "general_two_qubit_integer": 2,
+  "weights": [
+    {
+      "hardware_cut": [
+        0,
+        1,
+        3,
+        9,
+        10
+      ],
+      "chi": 4,
+      "weight": "1/3"
+    },
+    {
+      "hardware_cut": [
+        0,
+        4,
+        9,
+        10
+      ],
+      "chi": 4,
+      "weight": "1/3"
+    }
+  ],
+  "potentials": {
+    "1": "1/3",
+    "3": "1/3",
+    "4": "1/3"
+  },
+  "candidate_count": 77,
+  "all_cuts_searched": false,
+  "candidate_scope": "data singletons; sampled balls/support neighborhoods; index and coordinate sweeps; 24 seeded cuts extended in index order, adding a site only if strictly more than half its neighbors are inside (ties stay outside before canonicalization)",
+  "best_matching_cut": {
+    "hardware_cut": [
+      0
+    ],
+    "data_cut": [
+      0
+    ],
+    "chi": 2,
+    "boundary_edges": 2,
+    "matching_capacity": 1,
+    "rank2_ratio": "2",
+    "general_edge_ratio": "1/2"
+  },
+  "rounding_repair": "0",
+  "definition_sha256": "b0060a1b7e67bcd081689ce2769d8569b2e48719359c2088a45fc1f24de29e3d",
+  "script_sha256": "6fedd5d65d077fb2e9349f8531a794c12959a0cc0869e6792e99fa6a55e179cc",
+  "verification": {
+    "exact_rational_edge_inequalities": true,
+    "independent_dense_binary_ranks": true,
+    "doubled_weight_negative_control": true
+  },
+  "resources": {
+    "wall_seconds": 0.4919072911143303,
+    "cpu_seconds": 0.49154900000000007,
+    "peak_MiB": 86.421875,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

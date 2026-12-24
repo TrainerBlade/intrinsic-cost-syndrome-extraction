@@ -1,0 +1,16 @@
+code,n,k,layout,N,lower_general,lower_rank2,CNOT,T2,D
+Surface,9,1,local grid,17,4,4,4,4,6
+Surface,25,1,local grid,49,4,4,4,4,6
+BB,72,12,Tanner graph,144,2,2,7,7,9
+BB,108,8,Tanner graph,216,2,2,7,7,9
+BB,72,12,"extra ancilla qubits, degree four",432,2,2,35,35,37
+HGP,45,9,Tanner graph,81,3,3,6,6,8
+HGP,45,9,grid with attached qubits,162,7,11,18,54,148
+HGP,58,16,Tanner graph,100,3,3,8,8,10
+HGP,58,16,grid with attached qubits,200,7,11,20,60,164
+LP,40,2,Tanner graph,80,2,2,4,4,6
+Quantum Tanner,60,2,Tanner graph,120,2,2,12,12,14
+Quantum Tanner,144,12,Tanner graph,288,2,2,15,15,17
+Color,19,1,Tanner graph,37,3,3,6,6,8
+Color,37,1,Tanner graph,73,3,3,6,6,8
+Steane,7,1,Tanner graph,13,3,3,6,6,8

@@ -1,0 +1,158 @@
+{
+  "status": "pass",
+  "case": "hgp45-grid",
+  "checks": {
+    "metrics": {
+      "total_quantum_depth": 148,
+      "CX_containing_depth": 18,
+      "two_qubit_depth": 54,
+      "gate_counts": {
+        "RX": 342,
+        "MZZ": 288,
+        "X": 513,
+        "CX": 234,
+        "M": 342,
+        "MX": 342,
+        "Z": 513,
+        "R": 342,
+        "MXX": 288
+      },
+      "conditional_quantum_operations": 1026,
+      "classical_measurement_records": 1260,
+      "all_edges_and_layers_verified": true
+    },
+    "exact_expansion": true,
+    "gadgets": [
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      }
+    ],
+    "skeleton_Choi": true,
+    "cut": {
+      "exact_rational_edge_inequalities": true,
+      "independent_dense_binary_ranks": true,
+      "doubled_weight_negative_control": true
+    }
+  },
+  "script_sha256": "9861006b0ae18ec89baee08edb4398228a971dfdd0175c7a7466e5e94d5bd5f6",
+  "resources": {
+    "wall_seconds": 0.9882971248589456,
+    "cpu_seconds": 0.984025,
+    "peak_MiB": 35.1875,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

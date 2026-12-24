@@ -1,0 +1,2 @@
+space=0 words=1073741823 minimum_weight=28 coefficients=131233 word_low=649135182137557513 word_high=1266656732188946
+space=1 words=1073741823 minimum_weight=28 coefficients=5333424 word_low=53326855013376 word_high=24002905810401410

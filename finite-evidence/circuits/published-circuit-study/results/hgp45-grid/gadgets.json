@@ -1,0 +1,6914 @@
+{
+  "[9, 6, [0, 2, 4], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 6,
+      "target_ports": [
+        0,
+        2,
+        4
+      ],
+      "dual": false,
+      "terminal_count": 4,
+      "physical_sites": 13,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              11
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              12
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              11,
+              12
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              12
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              10
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              4,
+              1
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              6,
+              2
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              8,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              11
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              12
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 8,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 7, [1, 2, 5], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 7,
+      "target_ports": [
+        1,
+        2,
+        5
+      ],
+      "dual": false,
+      "terminal_count": 4,
+      "physical_sites": 13,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              11
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              12
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              11,
+              12
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              12
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              11
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              5,
+              1
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              6,
+              2
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              9,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              11
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              12
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 8,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 8, [3, 4, 5], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 8,
+      "target_ports": [
+        3,
+        4,
+        5
+      ],
+      "dual": false,
+      "terminal_count": 4,
+      "physical_sites": 13,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              11
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              12
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              11,
+              12
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              12
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              12
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              7,
+              1
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              8,
+              2
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              9,
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              12
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 8,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 0, [6], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 0,
+      "target_ports": [
+        6
+      ],
+      "dual": false,
+      "terminal_count": 2,
+      "physical_sites": 11,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              2
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              2,
+              3
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              2
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              8,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              2
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 4,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 1, [7], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 1,
+      "target_ports": [
+        7
+      ],
+      "dual": false,
+      "terminal_count": 2,
+      "physical_sites": 11,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              2
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              2,
+              3
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              3
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              9,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              3
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              2
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 4,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 2, [6, 7], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 2,
+      "target_ports": [
+        6,
+        7
+      ],
+      "dual": false,
+      "terminal_count": 3,
+      "physical_sites": 12,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              5
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              9,
+              1
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              10,
+              2
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 6,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 3, [8], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 3,
+      "target_ports": [
+        8
+      ],
+      "dual": false,
+      "terminal_count": 2,
+      "physical_sites": 11,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              2
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              2,
+              3
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              5
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              10,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              2
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              3
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 4,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 4, [6, 8], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 4,
+      "target_ports": [
+        6,
+        8
+      ],
+      "dual": false,
+      "terminal_count": 3,
+      "physical_sites": 12,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              7
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              9,
+              1
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              11,
+              2
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 6,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 5, [7, 8], false]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 5,
+      "target_ports": [
+        7,
+        8
+      ],
+      "dual": false,
+      "terminal_count": 3,
+      "physical_sites": 12,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "RX",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "RX",
+            "qubits": [
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 0
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 1
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 2
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MZZ",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 4
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 5
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 6
+          },
+          {
+            "op": "MZZ",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              0,
+              8
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              10,
+              1
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              11,
+              2
+            ]
+          }
+        ],
+        [
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 8
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "MX",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "X",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 6,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 0, [6], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 0,
+      "target_ports": [
+        6
+      ],
+      "dual": true,
+      "terminal_count": 2,
+      "physical_sites": 11,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              2
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              2,
+              3
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              2,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              8
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              2
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 4,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 1, [7], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 1,
+      "target_ports": [
+        7
+      ],
+      "dual": true,
+      "terminal_count": 2,
+      "physical_sites": 11,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              2
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              2,
+              3
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              3,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              9
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              3
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              2
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 4,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 2, [6, 7], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 2,
+      "target_ports": [
+        6,
+        7
+      ],
+      "dual": true,
+      "terminal_count": 3,
+      "physical_sites": 12,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              5,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              9
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              2,
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 6,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 3, [8], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 3,
+      "target_ports": [
+        8
+      ],
+      "dual": true,
+      "terminal_count": 2,
+      "physical_sites": 11,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              2
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              2,
+              3
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              5,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              10
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              5
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              2
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              3
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 4,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 4, [6, 8], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 4,
+      "target_ports": [
+        6,
+        8
+      ],
+      "dual": true,
+      "terminal_count": 3,
+      "physical_sites": 12,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              7,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              9
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              2,
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              7
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 6,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 5, [7, 8], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 5,
+      "target_ports": [
+        7,
+        8
+      ],
+      "dual": true,
+      "terminal_count": 3,
+      "physical_sites": 12,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              3
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              3,
+              4
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              4
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              8,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              10
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              2,
+              11
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              8
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              3
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 6,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 6, [0, 2, 4], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 6,
+      "target_ports": [
+        0,
+        2,
+        4
+      ],
+      "dual": true,
+      "terminal_count": 4,
+      "physical_sites": 13,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              11
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              12
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              11,
+              12
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              12
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              10,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              4
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              2,
+              6
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              3,
+              8
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              10
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              11
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              12
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 8,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 7, [1, 2, 5], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 7,
+      "target_ports": [
+        1,
+        2,
+        5
+      ],
+      "dual": true,
+      "terminal_count": 4,
+      "physical_sites": 13,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              11
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              12
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              11,
+              12
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              12
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              11,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              5
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              2,
+              6
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              3,
+              9
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              11
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              12
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 8,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  },
+  "[9, 8, [3, 4, 5], true]": {
+    "gadget": {
+      "length": 9,
+      "control_port": 8,
+      "target_ports": [
+        3,
+        4,
+        5
+      ],
+      "dual": true,
+      "terminal_count": 4,
+      "physical_sites": 13,
+      "records": 17,
+      "steps": [
+        [
+          {
+            "op": "R",
+            "qubits": [
+              4
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              5
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              6
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              7
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              8
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              9
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              10
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              11
+            ]
+          },
+          {
+            "op": "R",
+            "qubits": [
+              12
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              4,
+              5
+            ],
+            "record": 0
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              6,
+              7
+            ],
+            "record": 1
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              8,
+              9
+            ],
+            "record": 2
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              10,
+              11
+            ],
+            "record": 3
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              5
+            ],
+            "condition_xor": [
+              0
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              1
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              2
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              3
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MXX",
+            "qubits": [
+              5,
+              6
+            ],
+            "record": 4
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              7,
+              8
+            ],
+            "record": 5
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              9,
+              10
+            ],
+            "record": 6
+          },
+          {
+            "op": "MXX",
+            "qubits": [
+              11,
+              12
+            ],
+            "record": 7
+          }
+        ],
+        [
+          {
+            "op": "Z",
+            "qubits": [
+              6
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              7
+            ],
+            "condition_xor": [
+              4
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              8
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              9
+            ],
+            "condition_xor": [
+              4,
+              5
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              10
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              11
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              12
+            ],
+            "condition_xor": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        [
+          {
+            "op": "CX",
+            "qubits": [
+              12,
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              1,
+              7
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              2,
+              8
+            ]
+          },
+          {
+            "op": "CX",
+            "qubits": [
+              3,
+              9
+            ]
+          }
+        ],
+        [
+          {
+            "op": "MX",
+            "qubits": [
+              12
+            ],
+            "record": 8
+          },
+          {
+            "op": "M",
+            "qubits": [
+              4
+            ],
+            "record": 9
+          },
+          {
+            "op": "M",
+            "qubits": [
+              5
+            ],
+            "record": 10
+          },
+          {
+            "op": "M",
+            "qubits": [
+              6
+            ],
+            "record": 11
+          },
+          {
+            "op": "M",
+            "qubits": [
+              7
+            ],
+            "record": 12
+          },
+          {
+            "op": "M",
+            "qubits": [
+              8
+            ],
+            "record": 13
+          },
+          {
+            "op": "M",
+            "qubits": [
+              9
+            ],
+            "record": 14
+          },
+          {
+            "op": "M",
+            "qubits": [
+              10
+            ],
+            "record": 15
+          },
+          {
+            "op": "M",
+            "qubits": [
+              11
+            ],
+            "record": 16
+          }
+        ],
+        [
+          {
+            "op": "X",
+            "qubits": [
+              0
+            ],
+            "condition_xor": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              1
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              2
+            ],
+            "condition_xor": [
+              8
+            ]
+          },
+          {
+            "op": "Z",
+            "qubits": [
+              3
+            ],
+            "condition_xor": [
+              8
+            ]
+          }
+        ]
+      ]
+    },
+    "certificate": {
+      "exact_all_input_unitary_channel": true,
+      "pure_terminal_reference_Choi_generators": 8,
+      "discarded_environment_independent_of_input": true,
+      "all_CP_branches_by_pure_Choi_and_CPTP": true,
+      "missing_final_feedforward_rejected": true,
+      "verification_record_qubits_not_physical_resources": true
+    }
+  }
+}

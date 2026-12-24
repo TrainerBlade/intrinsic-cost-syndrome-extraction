@@ -1,0 +1,310 @@
+{
+  "status": "pass",
+  "total_quantum_depth": 164,
+  "CX_containing_depth": 20,
+  "two_qubit_depth": 60,
+  "gate_counts": {
+    "RX": 441,
+    "MZZ": 378,
+    "X": 708,
+    "CX": 324,
+    "M": 441,
+    "MX": 441,
+    "Z": 708,
+    "R": 441,
+    "MXX": 378
+  },
+  "conditional_quantum_operations": 1416,
+  "classical_measurement_records": 1638,
+  "all_edges_and_layers_verified": true,
+  "certificate": {
+    "compositional_all_input_all_branch_CP_proof": true,
+    "gadget_unitary_channels": 20,
+    "skeleton_instrument": {
+      "all_input_all_branch_Choi_isometry": true,
+      "direct_physical_branches": 3,
+      "branch_probability": "2^-42",
+      "exhaustive": false,
+      "wrong_output_rejected": true,
+      "redundant_syndromes": "all listed records tied to a signed independent basis",
+      "physical_data_locations_fixed": true,
+      "events": [
+        {
+          "layer": 25,
+          "site": 58,
+          "basis": "X",
+          "row": 0
+        },
+        {
+          "layer": 25,
+          "site": 59,
+          "basis": "X",
+          "row": 1
+        },
+        {
+          "layer": 25,
+          "site": 60,
+          "basis": "X",
+          "row": 2
+        },
+        {
+          "layer": 25,
+          "site": 61,
+          "basis": "X",
+          "row": 3
+        },
+        {
+          "layer": 25,
+          "site": 62,
+          "basis": "X",
+          "row": 4
+        },
+        {
+          "layer": 25,
+          "site": 63,
+          "basis": "X",
+          "row": 5
+        },
+        {
+          "layer": 25,
+          "site": 64,
+          "basis": "X",
+          "row": 6
+        },
+        {
+          "layer": 25,
+          "site": 65,
+          "basis": "X",
+          "row": 7
+        },
+        {
+          "layer": 25,
+          "site": 66,
+          "basis": "X",
+          "row": 8
+        },
+        {
+          "layer": 25,
+          "site": 67,
+          "basis": "X",
+          "row": 9
+        },
+        {
+          "layer": 25,
+          "site": 68,
+          "basis": "X",
+          "row": 10
+        },
+        {
+          "layer": 25,
+          "site": 69,
+          "basis": "X",
+          "row": 11
+        },
+        {
+          "layer": 25,
+          "site": 70,
+          "basis": "X",
+          "row": 12
+        },
+        {
+          "layer": 25,
+          "site": 71,
+          "basis": "X",
+          "row": 13
+        },
+        {
+          "layer": 25,
+          "site": 72,
+          "basis": "X",
+          "row": 14
+        },
+        {
+          "layer": 25,
+          "site": 73,
+          "basis": "X",
+          "row": 15
+        },
+        {
+          "layer": 25,
+          "site": 74,
+          "basis": "X",
+          "row": 16
+        },
+        {
+          "layer": 25,
+          "site": 75,
+          "basis": "X",
+          "row": 17
+        },
+        {
+          "layer": 25,
+          "site": 76,
+          "basis": "X",
+          "row": 18
+        },
+        {
+          "layer": 25,
+          "site": 77,
+          "basis": "X",
+          "row": 19
+        },
+        {
+          "layer": 25,
+          "site": 78,
+          "basis": "X",
+          "row": 20
+        },
+        {
+          "layer": 51,
+          "site": 79,
+          "basis": "Z",
+          "row": 21
+        },
+        {
+          "layer": 51,
+          "site": 80,
+          "basis": "Z",
+          "row": 22
+        },
+        {
+          "layer": 51,
+          "site": 81,
+          "basis": "Z",
+          "row": 23
+        },
+        {
+          "layer": 51,
+          "site": 82,
+          "basis": "Z",
+          "row": 24
+        },
+        {
+          "layer": 51,
+          "site": 83,
+          "basis": "Z",
+          "row": 25
+        },
+        {
+          "layer": 51,
+          "site": 84,
+          "basis": "Z",
+          "row": 26
+        },
+        {
+          "layer": 51,
+          "site": 85,
+          "basis": "Z",
+          "row": 27
+        },
+        {
+          "layer": 51,
+          "site": 86,
+          "basis": "Z",
+          "row": 28
+        },
+        {
+          "layer": 51,
+          "site": 87,
+          "basis": "Z",
+          "row": 29
+        },
+        {
+          "layer": 51,
+          "site": 88,
+          "basis": "Z",
+          "row": 30
+        },
+        {
+          "layer": 51,
+          "site": 89,
+          "basis": "Z",
+          "row": 31
+        },
+        {
+          "layer": 51,
+          "site": 90,
+          "basis": "Z",
+          "row": 32
+        },
+        {
+          "layer": 51,
+          "site": 91,
+          "basis": "Z",
+          "row": 33
+        },
+        {
+          "layer": 51,
+          "site": 92,
+          "basis": "Z",
+          "row": 34
+        },
+        {
+          "layer": 51,
+          "site": 93,
+          "basis": "Z",
+          "row": 35
+        },
+        {
+          "layer": 51,
+          "site": 94,
+          "basis": "Z",
+          "row": 36
+        },
+        {
+          "layer": 51,
+          "site": 95,
+          "basis": "Z",
+          "row": 37
+        },
+        {
+          "layer": 51,
+          "site": 96,
+          "basis": "Z",
+          "row": 38
+        },
+        {
+          "layer": 51,
+          "site": 97,
+          "basis": "Z",
+          "row": 39
+        },
+        {
+          "layer": 51,
+          "site": 98,
+          "basis": "Z",
+          "row": 40
+        },
+        {
+          "layer": 51,
+          "site": 99,
+          "basis": "Z",
+          "row": 41
+        }
+      ]
+    },
+    "composition": "each reset cat-bus gadget is the exact multi-CNOT channel on arbitrary terminal/reference inputs; compose with certified syndrome skeleton"
+  },
+  "preparation_and_readout_included": true,
+  "feedforward_applied_as_counted_quantum_operations": true,
+  "source_formula": 164,
+  "ancilla_count": 142,
+  "definition_sha256": "934690805b15ca0fd13436ea20c396d69ac814cf28e16a8a435944bdf52895e1",
+  "schedule_sha256": "b6b5690545b1bb9eff6f599feb92eb605b12f8ed9b1d7b0f88fc4d7ed607a8ec",
+  "script_sha256": "b92cfe7755c83bcbfb42a71934f51c36f26f8c14b89a906cb40ee34cde089526",
+  "resources": {
+    "wall_seconds": 0.7128524580039084,
+    "cpu_seconds": 0.710411,
+    "peak_MiB": 36.15625,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

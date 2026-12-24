@@ -1,0 +1,190 @@
+{
+  "status": "pass",
+  "total_quantum_depth": 6,
+  "CX_containing_depth": 4,
+  "two_qubit_depth": 4,
+  "gate_counts": {
+    "RX": 12,
+    "R": 12,
+    "CX": 80,
+    "MX": 12,
+    "M": 12
+  },
+  "certificate": {
+    "all_input_all_branch_Choi_isometry": true,
+    "direct_physical_branches": 5,
+    "branch_probability": "2^-24",
+    "exhaustive": false,
+    "wrong_output_rejected": true,
+    "redundant_syndromes": "all listed records tied to a signed independent basis",
+    "physical_data_locations_fixed": true,
+    "events": [
+      {
+        "layer": 5,
+        "site": 25,
+        "basis": "X",
+        "row": 0
+      },
+      {
+        "layer": 5,
+        "site": 26,
+        "basis": "X",
+        "row": 1
+      },
+      {
+        "layer": 5,
+        "site": 27,
+        "basis": "Z",
+        "row": 2
+      },
+      {
+        "layer": 5,
+        "site": 28,
+        "basis": "X",
+        "row": 3
+      },
+      {
+        "layer": 5,
+        "site": 29,
+        "basis": "Z",
+        "row": 4
+      },
+      {
+        "layer": 5,
+        "site": 30,
+        "basis": "X",
+        "row": 5
+      },
+      {
+        "layer": 5,
+        "site": 31,
+        "basis": "Z",
+        "row": 6
+      },
+      {
+        "layer": 5,
+        "site": 32,
+        "basis": "Z",
+        "row": 7
+      },
+      {
+        "layer": 5,
+        "site": 33,
+        "basis": "X",
+        "row": 8
+      },
+      {
+        "layer": 5,
+        "site": 34,
+        "basis": "Z",
+        "row": 9
+      },
+      {
+        "layer": 5,
+        "site": 35,
+        "basis": "X",
+        "row": 10
+      },
+      {
+        "layer": 5,
+        "site": 36,
+        "basis": "Z",
+        "row": 11
+      },
+      {
+        "layer": 5,
+        "site": 37,
+        "basis": "Z",
+        "row": 12
+      },
+      {
+        "layer": 5,
+        "site": 38,
+        "basis": "X",
+        "row": 13
+      },
+      {
+        "layer": 5,
+        "site": 39,
+        "basis": "Z",
+        "row": 14
+      },
+      {
+        "layer": 5,
+        "site": 40,
+        "basis": "X",
+        "row": 15
+      },
+      {
+        "layer": 5,
+        "site": 41,
+        "basis": "Z",
+        "row": 16
+      },
+      {
+        "layer": 5,
+        "site": 42,
+        "basis": "Z",
+        "row": 17
+      },
+      {
+        "layer": 5,
+        "site": 43,
+        "basis": "X",
+        "row": 18
+      },
+      {
+        "layer": 5,
+        "site": 44,
+        "basis": "Z",
+        "row": 19
+      },
+      {
+        "layer": 5,
+        "site": 45,
+        "basis": "X",
+        "row": 20
+      },
+      {
+        "layer": 5,
+        "site": 46,
+        "basis": "Z",
+        "row": 21
+      },
+      {
+        "layer": 5,
+        "site": 47,
+        "basis": "X",
+        "row": 22
+      },
+      {
+        "layer": 5,
+        "site": 48,
+        "basis": "X",
+        "row": 23
+      }
+    ]
+  },
+  "hardware_max_degree": 4,
+  "restricted_Tanner_CX_lower": 4,
+  "restricted_Tanner_CX_optimal": true,
+  "preparation_and_readout_included": true,
+  "definition_sha256": "c3cf7e270f453167058b8331dbad1b9b3aa9a37a5aa08220edff887219a90326",
+  "schedule_sha256": "ee9a68d7e89cf8f4f763a51ff36e07ba39d91e8bee2134b13f4189a40bb5a7f9",
+  "script_sha256": "3b8da91708a020845349f0a5058c1a8b63c112b003f31b3de2e7ed1e7e9e4214",
+  "resources": {
+    "wall_seconds": 0.1666638341266662,
+    "cpu_seconds": 0.164437,
+    "peak_MiB": 32.03125,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

@@ -1,0 +1,1388 @@
+[
+  {
+    "start_layer": 1,
+    "gadget_key": "[9, 6, [0, 2, 4], false]",
+    "physical_sites": [
+      45,
+      0,
+      12,
+      24,
+      81,
+      90,
+      99,
+      108,
+      117,
+      126,
+      135,
+      144,
+      153
+    ],
+    "record_offset": 0
+  },
+  {
+    "start_layer": 1,
+    "gadget_key": "[9, 6, [0, 2, 4], false]",
+    "physical_sites": [
+      46,
+      1,
+      13,
+      25,
+      82,
+      91,
+      100,
+      109,
+      118,
+      127,
+      136,
+      145,
+      154
+    ],
+    "record_offset": 17
+  },
+  {
+    "start_layer": 1,
+    "gadget_key": "[9, 6, [0, 2, 4], false]",
+    "physical_sites": [
+      47,
+      2,
+      14,
+      26,
+      83,
+      92,
+      101,
+      110,
+      119,
+      128,
+      137,
+      146,
+      155
+    ],
+    "record_offset": 34
+  },
+  {
+    "start_layer": 1,
+    "gadget_key": "[9, 6, [0, 2, 4], false]",
+    "physical_sites": [
+      48,
+      3,
+      15,
+      27,
+      84,
+      93,
+      102,
+      111,
+      120,
+      129,
+      138,
+      147,
+      156
+    ],
+    "record_offset": 51
+  },
+  {
+    "start_layer": 1,
+    "gadget_key": "[9, 6, [0, 2, 4], false]",
+    "physical_sites": [
+      49,
+      4,
+      16,
+      28,
+      85,
+      94,
+      103,
+      112,
+      121,
+      130,
+      139,
+      148,
+      157
+    ],
+    "record_offset": 68
+  },
+  {
+    "start_layer": 1,
+    "gadget_key": "[9, 6, [0, 2, 4], false]",
+    "physical_sites": [
+      50,
+      5,
+      17,
+      29,
+      86,
+      95,
+      104,
+      113,
+      122,
+      131,
+      140,
+      149,
+      158
+    ],
+    "record_offset": 85
+  },
+  {
+    "start_layer": 9,
+    "gadget_key": "[9, 7, [1, 2, 5], false]",
+    "physical_sites": [
+      51,
+      6,
+      12,
+      30,
+      81,
+      90,
+      99,
+      108,
+      117,
+      126,
+      135,
+      144,
+      153
+    ],
+    "record_offset": 102
+  },
+  {
+    "start_layer": 9,
+    "gadget_key": "[9, 7, [1, 2, 5], false]",
+    "physical_sites": [
+      52,
+      7,
+      13,
+      31,
+      82,
+      91,
+      100,
+      109,
+      118,
+      127,
+      136,
+      145,
+      154
+    ],
+    "record_offset": 119
+  },
+  {
+    "start_layer": 9,
+    "gadget_key": "[9, 7, [1, 2, 5], false]",
+    "physical_sites": [
+      53,
+      8,
+      14,
+      32,
+      83,
+      92,
+      101,
+      110,
+      119,
+      128,
+      137,
+      146,
+      155
+    ],
+    "record_offset": 136
+  },
+  {
+    "start_layer": 9,
+    "gadget_key": "[9, 7, [1, 2, 5], false]",
+    "physical_sites": [
+      54,
+      9,
+      15,
+      33,
+      84,
+      93,
+      102,
+      111,
+      120,
+      129,
+      138,
+      147,
+      156
+    ],
+    "record_offset": 153
+  },
+  {
+    "start_layer": 9,
+    "gadget_key": "[9, 7, [1, 2, 5], false]",
+    "physical_sites": [
+      55,
+      10,
+      16,
+      34,
+      85,
+      94,
+      103,
+      112,
+      121,
+      130,
+      139,
+      148,
+      157
+    ],
+    "record_offset": 170
+  },
+  {
+    "start_layer": 9,
+    "gadget_key": "[9, 7, [1, 2, 5], false]",
+    "physical_sites": [
+      56,
+      11,
+      17,
+      35,
+      86,
+      95,
+      104,
+      113,
+      122,
+      131,
+      140,
+      149,
+      158
+    ],
+    "record_offset": 187
+  },
+  {
+    "start_layer": 17,
+    "gadget_key": "[9, 8, [3, 4, 5], false]",
+    "physical_sites": [
+      57,
+      18,
+      24,
+      30,
+      81,
+      90,
+      99,
+      108,
+      117,
+      126,
+      135,
+      144,
+      153
+    ],
+    "record_offset": 204
+  },
+  {
+    "start_layer": 17,
+    "gadget_key": "[9, 8, [3, 4, 5], false]",
+    "physical_sites": [
+      58,
+      19,
+      25,
+      31,
+      82,
+      91,
+      100,
+      109,
+      118,
+      127,
+      136,
+      145,
+      154
+    ],
+    "record_offset": 221
+  },
+  {
+    "start_layer": 17,
+    "gadget_key": "[9, 8, [3, 4, 5], false]",
+    "physical_sites": [
+      59,
+      20,
+      26,
+      32,
+      83,
+      92,
+      101,
+      110,
+      119,
+      128,
+      137,
+      146,
+      155
+    ],
+    "record_offset": 238
+  },
+  {
+    "start_layer": 17,
+    "gadget_key": "[9, 8, [3, 4, 5], false]",
+    "physical_sites": [
+      60,
+      21,
+      27,
+      33,
+      84,
+      93,
+      102,
+      111,
+      120,
+      129,
+      138,
+      147,
+      156
+    ],
+    "record_offset": 255
+  },
+  {
+    "start_layer": 17,
+    "gadget_key": "[9, 8, [3, 4, 5], false]",
+    "physical_sites": [
+      61,
+      22,
+      28,
+      34,
+      85,
+      94,
+      103,
+      112,
+      121,
+      130,
+      139,
+      148,
+      157
+    ],
+    "record_offset": 272
+  },
+  {
+    "start_layer": 17,
+    "gadget_key": "[9, 8, [3, 4, 5], false]",
+    "physical_sites": [
+      62,
+      23,
+      29,
+      35,
+      86,
+      95,
+      104,
+      113,
+      122,
+      131,
+      140,
+      149,
+      158
+    ],
+    "record_offset": 289
+  },
+  {
+    "start_layer": 25,
+    "gadget_key": "[9, 0, [6], false]",
+    "physical_sites": [
+      45,
+      36,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "record_offset": 306
+  },
+  {
+    "start_layer": 25,
+    "gadget_key": "[9, 0, [6], false]",
+    "physical_sites": [
+      51,
+      39,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "record_offset": 323
+  },
+  {
+    "start_layer": 25,
+    "gadget_key": "[9, 0, [6], false]",
+    "physical_sites": [
+      57,
+      42,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "record_offset": 340
+  },
+  {
+    "start_layer": 33,
+    "gadget_key": "[9, 1, [7], false]",
+    "physical_sites": [
+      46,
+      37,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "record_offset": 357
+  },
+  {
+    "start_layer": 33,
+    "gadget_key": "[9, 1, [7], false]",
+    "physical_sites": [
+      52,
+      40,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "record_offset": 374
+  },
+  {
+    "start_layer": 33,
+    "gadget_key": "[9, 1, [7], false]",
+    "physical_sites": [
+      58,
+      43,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "record_offset": 391
+  },
+  {
+    "start_layer": 41,
+    "gadget_key": "[9, 2, [6, 7], false]",
+    "physical_sites": [
+      47,
+      36,
+      37,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "record_offset": 408
+  },
+  {
+    "start_layer": 41,
+    "gadget_key": "[9, 2, [6, 7], false]",
+    "physical_sites": [
+      53,
+      39,
+      40,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "record_offset": 425
+  },
+  {
+    "start_layer": 41,
+    "gadget_key": "[9, 2, [6, 7], false]",
+    "physical_sites": [
+      59,
+      42,
+      43,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "record_offset": 442
+  },
+  {
+    "start_layer": 49,
+    "gadget_key": "[9, 3, [8], false]",
+    "physical_sites": [
+      48,
+      38,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "record_offset": 459
+  },
+  {
+    "start_layer": 49,
+    "gadget_key": "[9, 3, [8], false]",
+    "physical_sites": [
+      54,
+      41,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "record_offset": 476
+  },
+  {
+    "start_layer": 49,
+    "gadget_key": "[9, 3, [8], false]",
+    "physical_sites": [
+      60,
+      44,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "record_offset": 493
+  },
+  {
+    "start_layer": 57,
+    "gadget_key": "[9, 4, [6, 8], false]",
+    "physical_sites": [
+      49,
+      36,
+      38,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "record_offset": 510
+  },
+  {
+    "start_layer": 57,
+    "gadget_key": "[9, 4, [6, 8], false]",
+    "physical_sites": [
+      55,
+      39,
+      41,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "record_offset": 527
+  },
+  {
+    "start_layer": 57,
+    "gadget_key": "[9, 4, [6, 8], false]",
+    "physical_sites": [
+      61,
+      42,
+      44,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "record_offset": 544
+  },
+  {
+    "start_layer": 65,
+    "gadget_key": "[9, 5, [7, 8], false]",
+    "physical_sites": [
+      50,
+      37,
+      38,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "record_offset": 561
+  },
+  {
+    "start_layer": 65,
+    "gadget_key": "[9, 5, [7, 8], false]",
+    "physical_sites": [
+      56,
+      40,
+      41,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "record_offset": 578
+  },
+  {
+    "start_layer": 65,
+    "gadget_key": "[9, 5, [7, 8], false]",
+    "physical_sites": [
+      62,
+      43,
+      44,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "record_offset": 595
+  },
+  {
+    "start_layer": 75,
+    "gadget_key": "[9, 0, [6], true]",
+    "physical_sites": [
+      63,
+      36,
+      87,
+      96,
+      105,
+      114,
+      123,
+      132,
+      141,
+      150,
+      159
+    ],
+    "record_offset": 630
+  },
+  {
+    "start_layer": 75,
+    "gadget_key": "[9, 0, [6], true]",
+    "physical_sites": [
+      64,
+      37,
+      88,
+      97,
+      106,
+      115,
+      124,
+      133,
+      142,
+      151,
+      160
+    ],
+    "record_offset": 647
+  },
+  {
+    "start_layer": 75,
+    "gadget_key": "[9, 0, [6], true]",
+    "physical_sites": [
+      65,
+      38,
+      89,
+      98,
+      107,
+      116,
+      125,
+      134,
+      143,
+      152,
+      161
+    ],
+    "record_offset": 664
+  },
+  {
+    "start_layer": 83,
+    "gadget_key": "[9, 1, [7], true]",
+    "physical_sites": [
+      66,
+      39,
+      87,
+      96,
+      105,
+      114,
+      123,
+      132,
+      141,
+      150,
+      159
+    ],
+    "record_offset": 681
+  },
+  {
+    "start_layer": 83,
+    "gadget_key": "[9, 1, [7], true]",
+    "physical_sites": [
+      67,
+      40,
+      88,
+      97,
+      106,
+      115,
+      124,
+      133,
+      142,
+      151,
+      160
+    ],
+    "record_offset": 698
+  },
+  {
+    "start_layer": 83,
+    "gadget_key": "[9, 1, [7], true]",
+    "physical_sites": [
+      68,
+      41,
+      89,
+      98,
+      107,
+      116,
+      125,
+      134,
+      143,
+      152,
+      161
+    ],
+    "record_offset": 715
+  },
+  {
+    "start_layer": 91,
+    "gadget_key": "[9, 2, [6, 7], true]",
+    "physical_sites": [
+      69,
+      36,
+      39,
+      87,
+      96,
+      105,
+      114,
+      123,
+      132,
+      141,
+      150,
+      159
+    ],
+    "record_offset": 732
+  },
+  {
+    "start_layer": 91,
+    "gadget_key": "[9, 2, [6, 7], true]",
+    "physical_sites": [
+      70,
+      37,
+      40,
+      88,
+      97,
+      106,
+      115,
+      124,
+      133,
+      142,
+      151,
+      160
+    ],
+    "record_offset": 749
+  },
+  {
+    "start_layer": 91,
+    "gadget_key": "[9, 2, [6, 7], true]",
+    "physical_sites": [
+      71,
+      38,
+      41,
+      89,
+      98,
+      107,
+      116,
+      125,
+      134,
+      143,
+      152,
+      161
+    ],
+    "record_offset": 766
+  },
+  {
+    "start_layer": 99,
+    "gadget_key": "[9, 3, [8], true]",
+    "physical_sites": [
+      72,
+      42,
+      87,
+      96,
+      105,
+      114,
+      123,
+      132,
+      141,
+      150,
+      159
+    ],
+    "record_offset": 783
+  },
+  {
+    "start_layer": 99,
+    "gadget_key": "[9, 3, [8], true]",
+    "physical_sites": [
+      73,
+      43,
+      88,
+      97,
+      106,
+      115,
+      124,
+      133,
+      142,
+      151,
+      160
+    ],
+    "record_offset": 800
+  },
+  {
+    "start_layer": 99,
+    "gadget_key": "[9, 3, [8], true]",
+    "physical_sites": [
+      74,
+      44,
+      89,
+      98,
+      107,
+      116,
+      125,
+      134,
+      143,
+      152,
+      161
+    ],
+    "record_offset": 817
+  },
+  {
+    "start_layer": 107,
+    "gadget_key": "[9, 4, [6, 8], true]",
+    "physical_sites": [
+      75,
+      36,
+      42,
+      87,
+      96,
+      105,
+      114,
+      123,
+      132,
+      141,
+      150,
+      159
+    ],
+    "record_offset": 834
+  },
+  {
+    "start_layer": 107,
+    "gadget_key": "[9, 4, [6, 8], true]",
+    "physical_sites": [
+      76,
+      37,
+      43,
+      88,
+      97,
+      106,
+      115,
+      124,
+      133,
+      142,
+      151,
+      160
+    ],
+    "record_offset": 851
+  },
+  {
+    "start_layer": 107,
+    "gadget_key": "[9, 4, [6, 8], true]",
+    "physical_sites": [
+      77,
+      38,
+      44,
+      89,
+      98,
+      107,
+      116,
+      125,
+      134,
+      143,
+      152,
+      161
+    ],
+    "record_offset": 868
+  },
+  {
+    "start_layer": 115,
+    "gadget_key": "[9, 5, [7, 8], true]",
+    "physical_sites": [
+      78,
+      39,
+      42,
+      87,
+      96,
+      105,
+      114,
+      123,
+      132,
+      141,
+      150,
+      159
+    ],
+    "record_offset": 885
+  },
+  {
+    "start_layer": 115,
+    "gadget_key": "[9, 5, [7, 8], true]",
+    "physical_sites": [
+      79,
+      40,
+      43,
+      88,
+      97,
+      106,
+      115,
+      124,
+      133,
+      142,
+      151,
+      160
+    ],
+    "record_offset": 902
+  },
+  {
+    "start_layer": 115,
+    "gadget_key": "[9, 5, [7, 8], true]",
+    "physical_sites": [
+      80,
+      41,
+      44,
+      89,
+      98,
+      107,
+      116,
+      125,
+      134,
+      143,
+      152,
+      161
+    ],
+    "record_offset": 919
+  },
+  {
+    "start_layer": 123,
+    "gadget_key": "[9, 6, [0, 2, 4], true]",
+    "physical_sites": [
+      63,
+      0,
+      2,
+      4,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ],
+    "record_offset": 936
+  },
+  {
+    "start_layer": 123,
+    "gadget_key": "[9, 6, [0, 2, 4], true]",
+    "physical_sites": [
+      66,
+      6,
+      8,
+      10,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "record_offset": 953
+  },
+  {
+    "start_layer": 123,
+    "gadget_key": "[9, 6, [0, 2, 4], true]",
+    "physical_sites": [
+      69,
+      12,
+      14,
+      16,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "record_offset": 970
+  },
+  {
+    "start_layer": 123,
+    "gadget_key": "[9, 6, [0, 2, 4], true]",
+    "physical_sites": [
+      72,
+      18,
+      20,
+      22,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "record_offset": 987
+  },
+  {
+    "start_layer": 123,
+    "gadget_key": "[9, 6, [0, 2, 4], true]",
+    "physical_sites": [
+      75,
+      24,
+      26,
+      28,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "record_offset": 1004
+  },
+  {
+    "start_layer": 123,
+    "gadget_key": "[9, 6, [0, 2, 4], true]",
+    "physical_sites": [
+      78,
+      30,
+      32,
+      34,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "record_offset": 1021
+  },
+  {
+    "start_layer": 131,
+    "gadget_key": "[9, 7, [1, 2, 5], true]",
+    "physical_sites": [
+      64,
+      1,
+      2,
+      5,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ],
+    "record_offset": 1038
+  },
+  {
+    "start_layer": 131,
+    "gadget_key": "[9, 7, [1, 2, 5], true]",
+    "physical_sites": [
+      67,
+      7,
+      8,
+      11,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "record_offset": 1055
+  },
+  {
+    "start_layer": 131,
+    "gadget_key": "[9, 7, [1, 2, 5], true]",
+    "physical_sites": [
+      70,
+      13,
+      14,
+      17,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "record_offset": 1072
+  },
+  {
+    "start_layer": 131,
+    "gadget_key": "[9, 7, [1, 2, 5], true]",
+    "physical_sites": [
+      73,
+      19,
+      20,
+      23,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "record_offset": 1089
+  },
+  {
+    "start_layer": 131,
+    "gadget_key": "[9, 7, [1, 2, 5], true]",
+    "physical_sites": [
+      76,
+      25,
+      26,
+      29,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "record_offset": 1106
+  },
+  {
+    "start_layer": 131,
+    "gadget_key": "[9, 7, [1, 2, 5], true]",
+    "physical_sites": [
+      79,
+      31,
+      32,
+      35,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "record_offset": 1123
+  },
+  {
+    "start_layer": 139,
+    "gadget_key": "[9, 8, [3, 4, 5], true]",
+    "physical_sites": [
+      65,
+      3,
+      4,
+      5,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ],
+    "record_offset": 1140
+  },
+  {
+    "start_layer": 139,
+    "gadget_key": "[9, 8, [3, 4, 5], true]",
+    "physical_sites": [
+      68,
+      9,
+      10,
+      11,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "record_offset": 1157
+  },
+  {
+    "start_layer": 139,
+    "gadget_key": "[9, 8, [3, 4, 5], true]",
+    "physical_sites": [
+      71,
+      15,
+      16,
+      17,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "record_offset": 1174
+  },
+  {
+    "start_layer": 139,
+    "gadget_key": "[9, 8, [3, 4, 5], true]",
+    "physical_sites": [
+      74,
+      21,
+      22,
+      23,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ],
+    "record_offset": 1191
+  },
+  {
+    "start_layer": 139,
+    "gadget_key": "[9, 8, [3, 4, 5], true]",
+    "physical_sites": [
+      77,
+      27,
+      28,
+      29,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "record_offset": 1208
+  },
+  {
+    "start_layer": 139,
+    "gadget_key": "[9, 8, [3, 4, 5], true]",
+    "physical_sites": [
+      80,
+      33,
+      34,
+      35,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "record_offset": 1225
+  }
+]

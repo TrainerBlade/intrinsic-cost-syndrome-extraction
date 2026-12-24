@@ -1,0 +1,170 @@
+{
+  "status": "pass",
+  "case": "hgp58-grid",
+  "checks": {
+    "metrics": {
+      "total_quantum_depth": 164,
+      "CX_containing_depth": 20,
+      "two_qubit_depth": 60,
+      "gate_counts": {
+        "RX": 441,
+        "MZZ": 378,
+        "X": 708,
+        "CX": 324,
+        "M": 441,
+        "MX": 441,
+        "Z": 708,
+        "R": 441,
+        "MXX": 378
+      },
+      "conditional_quantum_operations": 1416,
+      "classical_measurement_records": 1638,
+      "all_edges_and_layers_verified": true
+    },
+    "exact_expansion": true,
+    "gadgets": [
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      },
+      {
+        "distinct_CP_branches": 8,
+        "exhaustive": false,
+        "exact_normalization": false,
+        "chronological_MXX_MZZ_and_classical_XOR": true
+      }
+    ],
+    "skeleton_Choi": true,
+    "cut": {
+      "exact_rational_edge_inequalities": true,
+      "independent_dense_binary_ranks": true,
+      "doubled_weight_negative_control": true
+    }
+  },
+  "script_sha256": "9861006b0ae18ec89baee08edb4398228a971dfdd0175c7a7466e5e94d5bd5f6",
+  "resources": {
+    "wall_seconds": 1.193162000272423,
+    "cpu_seconds": 1.190507,
+    "peak_MiB": 36.234375,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

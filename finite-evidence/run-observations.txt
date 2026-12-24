@@ -1,0 +1,170 @@
+December 23, 2026. Table S1 and Appendix F
+HGP45 Tanner: N=81, general=3, rank-two=3, CNOT=6, two-qubit=6, total=8.
+The 7/7/9 product circuit below remains a comparison schedule.
+First-to-last gate counts 28, 27, 27, 23, 27, 30. All 81 overlaps agree.
+No triple assignment survives for either coloring in the strip tests.
+The three positive-demand test counts per coloring are 23226, 23389
+and 2287 for 3 by 3, 3 by w (w >= 4) and 4 by w (w >= 4).
+
+December 12, 2026. Table S1 and Sec. S4
+The two color-code rows below use the six-layer schedules. The earlier
+12/12/14 entries in the dated runs are retained baseline measurements.
+Case       sites   general   rank-two   CNOT   two-qubit   total
+color19       37         3          3      6           6       8
+color37       73         3          3      6           6       8
+The two gate lists reproduce from seeds 1 and 13. Both pass the coherent
+instrument check and the independent Stim flows. Each swapped-layer
+negative control fails as expected. The other thirteen rows agree with
+the earlier replay. See README.md for commands.
+
+Local reproduction, November 29, 2026
+The Intrinsic Cost of Quantum Syndrome Extraction
+macOS arm64; CPython 3.14.6; NumPy 2.3.5; Stim 1.16.0; Apple clang 21.0.0.
+
+Finite grid and Bell-budget fixtures
+local signs      chi=0  m=0  half-diamond=0.000000  Choi-F=1.000000
+local signs      chi=0  m=1  half-diamond=0.000000  Choi-F=1.000000
+degenerate ZZ    chi=1  m=0  half-diamond=0.500000  Choi-F=0.500000
+degenerate ZZ    chi=1  m=1  half-diamond=0.000000  Choi-F=1.000000
+degenerate ZZ    chi=1  m=2  half-diamond=0.000000  Choi-F=1.000000
+Bell             chi=2  m=0  half-diamond=0.750000  Choi-F=0.250000
+Bell             chi=2  m=1  half-diamond=0.500000  Choi-F=0.500000
+Bell             chi=2  m=2  half-diamond=0.000000  Choi-F=1.000000
+Bell             chi=2  m=3  half-diamond=0.000000  Choi-F=1.000000
+non-CSS logical  chi=1  m=0  half-diamond=0.500000  Choi-F=0.500000
+non-CSS logical  chi=1  m=1  half-diamond=0.000000  Choi-F=1.000000
+non-CSS logical  chi=1  m=2  half-diamond=0.000000  Choi-F=1.000000
+[[5,1,3]] 3x3 row-major sweep: 15120 labeled placements, max boundary 4, minimum of peak interior-prefix chi 4.
+
+Cut-rank and incidence tables, rerun November 30, 2026
+surface-12 equal-support rows X/Z 5 6
+surface-12 (22, 11, 11)
+gross equal-support rows X/Z 12 12
+gross (144, 72, 60)
+two-gross equal-support rows X/Z 24 24
+two-gross (288, 144, 132)
+mitten-150 equal-support rows X/Z 0 0
+mitten-150 (360, 120, 60)
+thumb 150 (360, 120, 60)
+thumb 200 (480, 160, 80)
+thumb 300 (720, 240, 120)
+thumb 500 (1200, 400, 200)
+thumb 540 (1296, 432, 216)
+thumb 630 (1512, 504, 252)
+thumb 780 (1872, 624, 312)
+thumb 975 (2340, 780, 390)
+Both finger bases span the full supported row spaces.
+
+Sparse Gross certificate
+PASS: independent standard-library check of pinned inputs, elimination/recovery certificates, logical quotients, schedules, depth counts and distinct chi=56 witness.
+
+Source-to-schedule checks and bus interface maps
+bb72 all seven directed Table 5 CNOT layers
+bb108 all seven directed Table 5 CNOT layers
+hgp45 regenerated rows and source-schedule.json
+hgp45-grid 72 gadget terminal maps; 40 skeleton layers; 36 signed check records
+hgp58 regenerated rows and source-schedule.json
+hgp58-grid 84 gadget terminal maps; 52 skeleton layers; 42 signed check records
+lp40 regenerated rows and source-schedule.json
+qt60 regenerated rows and alternating-schedule.json
+qt144 regenerated rows and alternating-schedule.json
+color19 regenerated rows and source-schedule.json
+color37 regenerated rows and source-schedule.json
+steane7-asc regenerated rows and source-schedule.json
+surface3-native four CNOT bands from regenerated Stim circuit
+surface5-native four CNOT bands from regenerated Stim circuit
+bb72-proxy regenerated rows and source-schedule.json
+
+Explicit depth certificates, December 5, 2026
+surface3-native: ranks [(7, 6), (6, 7)], chi [5, 5], demand/capacity 10/3, required capacity >= 4, surface3-native two-qubit/total witness 4/6
+surface5-native: ranks [(12, 21), (11, 22)], chi [9, 9], demand/capacity 18/5, required capacity >= 4, surface5-native two-qubit/total witness 4/6
+  HGP45 flipped pair [5, 86]: ranks (23, 36), chi 23
+  HGP45 flipped pair [5, 86]: ranks (27, 34), chi 25
+hgp45-grid: ranks [(22, 36), (28, 34), (2, 36), (2, 36), (2, 36), (2, 36), (2, 36), (2, 36)], chi [22, 26, 2, 2, 2, 2, 2, 2], demand/capacity 60/6, required capacity >= 11, hgp45 two-qubit/total witness 7/9
+hgp58-grid: ranks [(28, 42), (34, 40), (2, 42), (2, 42), (2, 42), (2, 42), (2, 42), (2, 42), (2, 42)], chi [28, 32, 2, 2, 2, 2, 2, 2, 2], demand/capacity 74/7, required capacity >= 11, hgp58 two-qubit/total witness 8/10
+surface3-native: cut-based general/restricted lower bounds 3/4
+surface5-native: cut-based general/restricted lower bounds 3/4
+hgp45-grid: cut-based general/restricted lower bounds 7/11
+hgp58-grid: cut-based general/restricted lower bounds 7/11
+PASS: four depth certificates, four CNOT witnesses and twelve negative controls.
+For the general four-layer bounds run verify_three.cpp (17 sites) and transfer_check.py (31 and 49 sites).
+Rectangle cuts 1872, larger square cuts 84, terminal contractions 80
+Archived d=3 and d=5 check sets, site counts and physical edges match.
+361 maximal matchings, 47045881 ordered triples
+255 equal cuts: 104 survivors, 0 fixed by time reversal
+Equal cuts and eight extra cuts: 0 survivors
+630 unequal cuts alone: 0 survivors
+
+Local rank tests on 17, 31 and 49 sites, December 5, 2026
+d=3: 641 choices, 316 calls, local tests feasible=True
+d=4: 1231 choices, 3933 calls, local tests feasible=False
+d=5: 2001 choices, 9 calls, local tests feasible=False
+
+Gate counts and strongest certificate per row, December 5, 2026
+bb72 (144, 2, 2, 7, 7, 9)
+bb108 (216, 2, 2, 7, 7, 9)
+bb72-proxy (432, 2, 2, 35, 35, 37)
+hgp45 (81, 3, 3, 7, 7, 9)
+hgp45-grid (162, 7, 11, 18, 54, 148)
+hgp58 (100, 3, 3, 8, 8, 10)
+hgp58-grid (200, 7, 11, 20, 60, 164)
+lp40 (80, 2, 2, 4, 4, 6)
+qt60 (120, 2, 2, 12, 12, 14)
+qt144 (288, 2, 2, 15, 15, 17)
+color19 (37, 3, 3, 12, 12, 14)
+color37 (73, 3, 3, 12, 12, 14)
+steane7-asc (13, 3, 3, 6, 6, 8)
+surface3-native (17, 4, 4, 4, 4, 6)
+surface5-native (49, 4, 4, 4, 4, 6)
+PASS: all 15 displayed rows for 12 codes, plus the small adaptive-gadget control.
+
+All nonzero supported finger words
+space=0 words=1073741823 minimum_weight=28 coefficients=131233 word_low=649135182137557513 word_high=1266656732188946
+space=1 words=1073741823 minimum_weight=28 coefficients=5333424 word_low=53326855013376 word_high=24002905810401410
+
+Seeded balanced search with exact-cut witnesses
+surface-12 seed 0 best 13
+surface-12 seed 1 best 11
+surface-12 seed 2 best 13
+surface-12 seed 3 best 11
+gross seed 0 best 60
+gross seed 1 best 60
+gross seed 2 best 56
+gross seed 3 best 60
+gross seed 4 best 60
+gross seed 5 best 60
+two-gross seed 0 best 136
+two-gross seed 1 best 136
+two-gross seed 2 best 148
+mitten-150 seed 0 best 77
+mitten-150 seed 1 best 76
+mitten-150 seed 2 best 76
+mitten-150 seed 3 best 77
+surface-12 n 144 k 1 natural 11 annealed 11 table 11
+gross n 144 k 12 natural 60 annealed 56 table 56
+two-gross n 288 k 12 natural 132 annealed 136 table 132
+mitten-150 n 150 k 30 natural 84 annealed 76 table 76
+elapsed_seconds 62.649
+
+
+Original finite search only. The four explicit certificates above supersede the corresponding bounds.
+Seeded hardware-cut certificates regenerated on November 30, 2026
+NumPy 2.3.5 and SciPy 1.16.3. Against their original sources all 15 certificates
+matched on exact weights, potentials, candidate counts, cuts, ranks and ratios.
+The refreshed generator documents the original tie rule.
+Case, rational rank-two bound, number of positive cut weights:
+bb108 2 1
+bb72 2 21
+bb72-proxy 2 1
+color19 22/9 7
+color37 73/34 15
+hgp45 130/47 21
+hgp45-grid 37/5 38
+hgp58 58/21 49
+hgp58-grid 194/25 48
+lp40 2 10
+qt144 2 1
+qt60 2 1
+steane7-asc 18/7 4
+surface3-native 8/3 2
+surface5-native 11/5 4

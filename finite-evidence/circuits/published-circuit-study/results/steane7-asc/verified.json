@@ -1,0 +1,82 @@
+{
+  "status": "pass",
+  "total_quantum_depth": 8,
+  "CX_containing_depth": 6,
+  "two_qubit_depth": 6,
+  "gate_counts": {
+    "RX": 3,
+    "R": 3,
+    "CX": 24,
+    "MX": 3,
+    "M": 3
+  },
+  "certificate": {
+    "all_input_all_branch_Choi_isometry": true,
+    "direct_physical_branches": 64,
+    "branch_probability": "2^-6",
+    "exhaustive": true,
+    "wrong_output_rejected": true,
+    "redundant_syndromes": "all listed records tied to a signed independent basis",
+    "physical_data_locations_fixed": true,
+    "events": [
+      {
+        "layer": 7,
+        "site": 7,
+        "basis": "X",
+        "row": 0
+      },
+      {
+        "layer": 7,
+        "site": 8,
+        "basis": "X",
+        "row": 1
+      },
+      {
+        "layer": 7,
+        "site": 9,
+        "basis": "X",
+        "row": 2
+      },
+      {
+        "layer": 7,
+        "site": 10,
+        "basis": "Z",
+        "row": 3
+      },
+      {
+        "layer": 7,
+        "site": 11,
+        "basis": "Z",
+        "row": 4
+      },
+      {
+        "layer": 7,
+        "site": 12,
+        "basis": "Z",
+        "row": 5
+      }
+    ]
+  },
+  "hardware_max_degree": 6,
+  "restricted_Tanner_CX_lower": 6,
+  "restricted_Tanner_CX_optimal": true,
+  "preparation_and_readout_included": true,
+  "definition_sha256": "4d95b76eb3a447011686ce8ea7f7e6918303679f8f1fb479582adfd01609890b",
+  "schedule_sha256": "4b6619b4b4a476adaf5bf674bebae99d021556ef798cea183a492251ad31269c",
+  "script_sha256": "3b8da91708a020845349f0a5058c1a8b63c112b003f31b3de2e7ed1e7e9e4214",
+  "resources": {
+    "wall_seconds": 0.44326991704292595,
+    "cpu_seconds": 0.441117,
+    "peak_MiB": 31.734375,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "status": "pass",
+  "case": "surface5-native",
+  "checks": {
+    "metrics": {
+      "total_quantum_depth": 6,
+      "CX_containing_depth": 4,
+      "two_qubit_depth": 4,
+      "gate_counts": {
+        "RX": 12,
+        "R": 12,
+        "CX": 80,
+        "MX": 12,
+        "M": 12
+      }
+    },
+    "instrument": {
+      "all_input_all_branch_Choi_isometry": true,
+      "direct_physical_branches": 3,
+      "branch_probability": "2^-24",
+      "exhaustive": false,
+      "wrong_output_rejected": true,
+      "redundant_syndromes": "all listed records tied to a signed independent basis",
+      "physical_data_locations_fixed": true,
+      "events": [
+        {
+          "layer": 5,
+          "site": 25,
+          "basis": "X",
+          "row": 0
+        },
+        {
+          "layer": 5,
+          "site": 26,
+          "basis": "X",
+          "row": 1
+        },
+        {
+          "layer": 5,
+          "site": 27,
+          "basis": "Z",
+          "row": 2
+        },
+        {
+          "layer": 5,
+          "site": 28,
+          "basis": "X",
+          "row": 3
+        },
+        {
+          "layer": 5,
+          "site": 29,
+          "basis": "Z",
+          "row": 4
+        },
+        {
+          "layer": 5,
+          "site": 30,
+          "basis": "X",
+          "row": 5
+        },
+        {
+          "layer": 5,
+          "site": 31,
+          "basis": "Z",
+          "row": 6
+        },
+        {
+          "layer": 5,
+          "site": 32,
+          "basis": "Z",
+          "row": 7
+        },
+        {
+          "layer": 5,
+          "site": 33,
+          "basis": "X",
+          "row": 8
+        },
+        {
+          "layer": 5,
+          "site": 34,
+          "basis": "Z",
+          "row": 9
+        },
+        {
+          "layer": 5,
+          "site": 35,
+          "basis": "X",
+          "row": 10
+        },
+        {
+          "layer": 5,
+          "site": 36,
+          "basis": "Z",
+          "row": 11
+        },
+        {
+          "layer": 5,
+          "site": 37,
+          "basis": "Z",
+          "row": 12
+        },
+        {
+          "layer": 5,
+          "site": 38,
+          "basis": "X",
+          "row": 13
+        },
+        {
+          "layer": 5,
+          "site": 39,
+          "basis": "Z",
+          "row": 14
+        },
+        {
+          "layer": 5,
+          "site": 40,
+          "basis": "X",
+          "row": 15
+        },
+        {
+          "layer": 5,
+          "site": 41,
+          "basis": "Z",
+          "row": 16
+        },
+        {
+          "layer": 5,
+          "site": 42,
+          "basis": "Z",
+          "row": 17
+        },
+        {
+          "layer": 5,
+          "site": 43,
+          "basis": "X",
+          "row": 18
+        },
+        {
+          "layer": 5,
+          "site": 44,
+          "basis": "Z",
+          "row": 19
+        },
+        {
+          "layer": 5,
+          "site": 45,
+          "basis": "X",
+          "row": 20
+        },
+        {
+          "layer": 5,
+          "site": 46,
+          "basis": "Z",
+          "row": 21
+        },
+        {
+          "layer": 5,
+          "site": 47,
+          "basis": "X",
+          "row": 22
+        },
+        {
+          "layer": 5,
+          "site": 48,
+          "basis": "X",
+          "row": 23
+        }
+      ]
+    },
+    "cut": {
+      "exact_rational_edge_inequalities": true,
+      "independent_dense_binary_ranks": true,
+      "doubled_weight_negative_control": true
+    }
+  },
+  "script_sha256": "9861006b0ae18ec89baee08edb4398228a971dfdd0175c7a7466e5e94d5bd5f6",
+  "resources": {
+    "wall_seconds": 0.1266811671666801,
+    "cpu_seconds": 0.12550099999999997,
+    "peak_MiB": 32.078125,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

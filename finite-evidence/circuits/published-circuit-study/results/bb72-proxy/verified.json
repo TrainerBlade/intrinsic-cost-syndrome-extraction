@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "total_quantum_depth": 37,
+  "CX_containing_depth": 35,
+  "two_qubit_depth": 35,
+  "gate_counts": {
+    "RX": 36,
+    "R": 324,
+    "CX": 2160,
+    "MX": 36,
+    "M": 36
+  },
+  "certificate": {
+    "all_input_all_branch_Choi_isometry": true,
+    "proxies_return_exactly_zero": true,
+    "clean_path_isometry_verified": true,
+    "missing_uncompute_rejected": true,
+    "wrong_output_rejected": true
+  },
+  "hardware_max_degree": 4,
+  "restricted_Tanner_CX_lower": null,
+  "restricted_Tanner_CX_optimal": false,
+  "preparation_and_readout_included": true,
+  "definition_sha256": "f15992ae831ec92ab06e1861cecd547ed6ec96e69d3a60b6a99f5eb62dfa39ad",
+  "schedule_sha256": "01efab7fe1fd626af328884c26775fd5128b0ced542a6b9ebac1c4e904cfb952",
+  "script_sha256": "3b8da91708a020845349f0a5058c1a8b63c112b003f31b3de2e7ed1e7e9e4214",
+  "resources": {
+    "wall_seconds": 0.5107756659854203,
+    "cpu_seconds": 0.5090520000000001,
+    "peak_MiB": 33.296875,
+    "thermal_before": "nominal",
+    "thermal_after": "nominal",
+    "numerical_threads": 1,
+    "gpu": false,
+    "CPU_limit": [
+      25,
+      30
+    ],
+    "wall_alarm": 40,
+    "nice_increment": 10
+  }
+}

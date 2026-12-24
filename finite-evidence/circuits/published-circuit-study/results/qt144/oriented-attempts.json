@@ -1,0 +1,90 @@
+[
+  {
+    "swap_X_blocks": false,
+    "swap_Z_blocks": false,
+    "transpose_coordinates": false,
+    "violations": 736,
+    "band_depths": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "swap_X_blocks": false,
+    "swap_Z_blocks": false,
+    "transpose_coordinates": true,
+    "violations": 0,
+    "band_depths": [
+      9,
+      8,
+      4
+    ]
+  },
+  {
+    "swap_X_blocks": false,
+    "swap_Z_blocks": true,
+    "transpose_coordinates": false,
+    "violations": 0,
+    "band_depths": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "swap_X_blocks": false,
+    "swap_Z_blocks": true,
+    "transpose_coordinates": true,
+    "violations": 736,
+    "band_depths": [
+      9,
+      8,
+      4
+    ]
+  },
+  {
+    "swap_X_blocks": true,
+    "swap_Z_blocks": false,
+    "transpose_coordinates": false,
+    "violations": 0,
+    "band_depths": [
+      9,
+      8,
+      4
+    ]
+  },
+  {
+    "swap_X_blocks": true,
+    "swap_Z_blocks": false,
+    "transpose_coordinates": true,
+    "violations": 736,
+    "band_depths": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "swap_X_blocks": true,
+    "swap_Z_blocks": true,
+    "transpose_coordinates": false,
+    "violations": 736,
+    "band_depths": [
+      9,
+      8,
+      4
+    ]
+  },
+  {
+    "swap_X_blocks": true,
+    "swap_Z_blocks": true,
+    "transpose_coordinates": true,
+    "violations": 0,
+    "band_depths": [
+      4,
+      8,
+      9
+    ]
+  }
+]
