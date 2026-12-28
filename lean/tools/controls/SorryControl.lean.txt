@@ -1,0 +1,24 @@
+import Mathlib
+import IntrinsicCost.Main.Theorem25
+
+/-!
+NEGATIVE CONTROL 2: Lean accepts this file with a warning, and the axiom gate must reject it.
+
+The same false statement as in `DroppedDistance.lean`, with the gap closed by a placeholder.
+-/
+
+namespace IntrinsicCost
+
+open IntrinsicCutCost
+
+theorem lower_bound_with_gap {D : Type} [Fintype D] [DecidableEq D] (C : PauliList D)
+    {R a : ℝ} (hR : 0 < R) (ha : 0 < a) (hC : C.Commuting) (hI : C.Indep)
+    (hk : R * Fintype.card D ≤ C.k)
+    (hn : lengthThreshold a ≤ Fintype.card D) {ℓ : ℕ} (pos : D ↪ Fin ℓ × Fin ℓ)
+    (c : HwCircuit (gridGraph ℓ ℓ) pos (Fin C.r → ZMod 2)) (hex : c.IsExact C) :
+    lowerConst R a * max 1 ((Fintype.card D : ℝ) / Real.sqrt ((ℓ ^ 2 : ℕ) : ℝ)) ≤ c.depth :=
+  lower_bound C hR ha hC hI hk (by sorry) hn pos c hex
+
+end IntrinsicCost
+
+#print axioms IntrinsicCost.lower_bound_with_gap

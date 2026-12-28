@@ -1,0 +1,37 @@
+The Intrinsic Cost of Quantum Syndrome Extraction
+Chia-Tung Chu and Liang Jiang
+https://arxiv.org/abs/2609.39705v3
+
+This notice applies to the lean/ subtree only.
+
+New original code in this release is provided under the Apache License,
+Version 2.0 (LICENSE). Existing components retain their respective terms.
+
+Formalpedia, Formalized mathematics from Prove2Me
+https://github.com/prove2me/formalpedia
+Revision 919d330fa98a790175cff0dde487f3b2602b875f, environment 0df444a
+Apache License, Version 2.0 (upstream/LICENSE-Apache-2.0.txt)
+
+@Iris Ye authored the definitions and theorem statements. @wurtle authored
+the twelve upstream proofs. The files in upstream/ preserve the source
+headers and bytes. The theorem templates and solutions are stored with
+.txt suffixes so that they do not become build targets.
+
+IntrinsicCost/Upstream/ and C3/V2/ consolidate imports, isolate helper
+namespaces and supply proofs for the upstream statements. The proof of
+v2 Theorem 7.2 comes from the authors' grid project. C3/AdaptiveCut.lean
+adapts @wurtle's layer argument for Remark 3.6 and uses material from
+Theorem 3.5 and Proposition F.1. See the source headers for changes.
+
+C3/SingleCut.lean combines the authors' single-cut project with shared
+imports and upstream proofs. Its original single-cut portions retain
+the MIT License (ref/single-cut/LICENSE-MIT.txt). The Formalpedia material
+and adaptations retain their Apache-2.0 terms. See ref/single-cut/NOTICE.txt.
+
+The historical notices in ref/grid/ and ref/single-cut/ describe the earlier
+standalone packages, with paths relative to those packages. The grid
+notice predates the choice of Apache-2.0 for this release's new code.
+
+Lean, Mathlib and their dependencies are installed separately under their
+own terms. The repository's finite calculations and data have separate
+provenance and licenses. See ../README.md and ../finite-evidence/.

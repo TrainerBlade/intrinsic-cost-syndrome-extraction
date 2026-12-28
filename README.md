@@ -2,9 +2,15 @@
 
 **Chia-Tung Chu and Liang Jiang** · [Preprint](https://arxiv.org/abs/2609.39705) · [Table S1 as CSV](checks/table-s1.csv) · [Evidence release](https://github.com/TrainerBlade/intrinsic-cost-syndrome-extraction/releases/tag/arxiv-v3)
 
-This repository contains the data and programs for the finite calculations in the revised manuscript. The tag `arxiv-v3` identifies the evidence snapshot for that revision. The release asset [finite-evidence.zip](https://github.com/TrainerBlade/intrinsic-cost-syndrome-extraction/releases/download/arxiv-v3/finite-evidence.zip) is the ancillary archive. Its SHA-256 is `a51b1c89343e7cd9401d1c6c13107e6ae3bb1247bdf835de583c7b8d49bef9e9`.
+This repository accompanies [arXiv v3](https://arxiv.org/abs/2609.39705v3) with [Lean 4 proofs](lean/) and reproducible finite calculations. The tag `arxiv-v3` identifies the evidence snapshot for that revision. The release asset [finite-evidence.zip](https://github.com/TrainerBlade/intrinsic-cost-syndrome-extraction/releases/download/arxiv-v3/finite-evidence.zip) is the ancillary archive. Its SHA-256 is `a51b1c89343e7cd9401d1c6c13107e6ae3bb1247bdf835de583c7b8d49bef9e9`.
 
 The directory [finite-evidence/](finite-evidence/) contains the same 170 files, including the manifest of 169 file hashes. The repository also provides [independent checks](checks/) and a [replay script](reproduce.py). To get those, clone the repository or use the source archive for the tag.
+
+## Check a proof
+
+The [proof map](lean/RESULTS.md) links the six numbered definitions and 33 numbered results to Lean source. Start with [Theorem 9](lean/RESULTS.md#t09) for the cost across a cut, or [Theorem 25](lean/RESULTS.md#t25) for square grids. The [replay guide](lean/README.md) covers the pinned build, axiom audit and kernel checks. The proof project runs separately from the finite calculations below.
+
+[Theorem 22](lean/RESULTS.md#t22) applies to each qualifying quantum Tanner construction. [Appendix D’s family existence claim](lean/RESULTS.md#x22) remains open in Lean. The grid theorem uses other hypotheses and does not require that construction.
 
 ## Start with a two-qubit depth comparison
 
@@ -60,7 +66,7 @@ The local conditions admit a pattern at side three and rule out sides four and f
 | How do the fixed layouts compare? | [Cut witnesses](finite-evidence/check_depth.py), [45-qubit schedule](finite-evidence/check_hgp45.py), [binary map](checks/six_layers_45.py) | Distinguish arbitrary operations from operators of Schmidt rank at most two. |
 | Which checks concern the annular construction? | [Explicit instances](checks/verify_annular_rate.py), [packing and projectors](checks/check_protocols_annuli.py) | Check distances, expansion, locality, syndrome recovery and packing on finite instances. |
 | What happens with limited Bell pairs or a Pauli frame? | [Resource tests](finite-evidence/check_fixtures.py), [small instruments](checks/check_operational.py), [Pauli frame](checks/check_frame.py) | On the two-qubit example the raw XX expectation is zero. Correcting the signs with the record gives one. |
-| What underlies the grid results? | [Compiler checks](checks/uniform-grid-checks.py), [locality checks](checks/check_locality.py) | Check remote CNOTs, signed projectors, tilings and small stabilizer spaces. The scaling laws require the proofs in the paper. |
+| What underlies the grid results? | [Compiler checks](checks/uniform-grid-checks.py), [locality checks](checks/check_locality.py) | Check remote CNOTs, signed projectors, tilings and small stabilizer spaces. See also the [formal grid results](lean/RESULTS.md#t25). |
 
 The finite tests establish the stated instances under the ideal circuit model. A heuristic cut search produces witnesses and does not certify a global minimum. No noise threshold or fault-tolerant circuit distance follows from the schedule checks.
 
