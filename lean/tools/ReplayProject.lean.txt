@@ -1,0 +1,49 @@
+import Lean
+import Lean.Replay
+/-!
+Replay all project declarations together against a separately imported Mathlib.
+This uses Lean.Environment.replay, the kernel interface used by LeanChecker.
+The input file contains the fully qualified declaration names, one per line.
+-/
+open Lean
+def main (args : List String) : IO Unit := do
+  initSearchPath (← findSysroot)
+  let [root, n, names] := args | throw (IO.userError "expected root module, module count and declaration list")
+  let base ← importModules #[{module := `Mathlib}] {}
+  let orig ← importModules #[{module := root.toName}] {}
+  let k := orig.toKernelEnv
+  let mut project : Std.HashMap Name ConstantInfo := {}
+  let mut count := 0
+  for i in [0:orig.header.moduleNames.size] do
+    let m := orig.header.moduleNames[i]!
+    if [`C3, `Definitions, `IntrinsicCost, `Audit].contains m.getRoot then
+      count := count + 1
+      IO.println s!"module {m}"
+      for name in orig.header.moduleData[i]!.constNames do
+        let some c := k.find? name | throw (IO.userError s!"missing constant {name}")
+        if c.isPartial then
+          IO.println s!"partial auxiliary {name}"
+          continue
+        if c.isUnsafe || c.isAxiom || (base.toKernelEnv.find? name).isSome then
+          throw (IO.userError s!"unexpected constant {name}")
+        project := project.insert name c
+  unless count == n.toNat! do throw (IO.userError s!"unexpected module count {count}")
+  for (_, ci) in project do
+    let mut used := ci.type.getUsedConstants
+    if let some val := ci.value? (allowOpaque := true) then
+      used := used ++ val.getUsedConstants
+    for ref in used do
+      if !project.contains ref && (base.toKernelEnv.find? ref).isNone then
+        throw (IO.userError s!"missing dependency {ref} in {ci.name}")
+  IO.println s!"Replaying {project.size} constants from {count} project modules"
+  let target ← base.replay project
+  for (name, _) in project do
+    unless (target.toKernelEnv.find? name).isSome do throw (IO.userError s!"missing replay {name}")
+  let mut num := 0
+  for line in (← IO.FS.lines names) do
+    let name := line.trimAscii.toString.toName
+    let some c := target.toKernelEnv.find? name | throw (IO.userError s!"unreplayed registration {name}")
+    unless project.contains name do throw (IO.userError s!"external registration {name}")
+    if !c.isTheorem then IO.println s!"non-theorem registration {name}"
+    num := num + 1
+  IO.println s!"PASS {project.size} project constants rebuilt, {num} registrations checked"

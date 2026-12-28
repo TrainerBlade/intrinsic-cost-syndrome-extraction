@@ -1,0 +1,26 @@
+Formal proof of the exact cost across one cut
+Chia-Tung Chu and Liang Jiang, The Intrinsic Cost of Quantum Syndrome Extraction
+https://arxiv.org/abs/2609.39705v3
+
+The ten files under upstream/ are unchanged copies from Prove2Me's Formalpedia.
+https://github.com/prove2me/formalpedia/tree/919d330fa98a790175cff0dde487f3b2602b875f/envs/0df444a
+The original authors, source links and relevant dates are in each header.
+The pinned hashes are in upstream.json. See LICENSE-Apache-2.0.txt.
+
+@Iris Ye contributed the definitions and theorem statements. @wurtle
+contributed the accepted solutions for Lemma 3.4, Proposition F.1 and
+Corollary 3.9. We adapt the operator and branch arguments to the network
+model, and prove the exact cost theorem with a joint Fourier measurement.
+
+The generated file Verified38.lean combines and modifies the original
+material. The script replay.py combines imports, isolates namespaces,
+supplies the proof of Lemma 3.4, adds our proof and instantiates it against
+a renamed copy of the original theorem. Upstream code and material
+derived from it retain Apache-2.0 terms, including in this combined file.
+The authors' own code is under MIT (LICENSE-MIT.txt). Original explanatory
+text and data are under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Lean and Mathlib are installed separately and retain their own licenses.
+
+GPT-6.3 Astra assisted with checking and extending the formalizations.
+The proof was checked locally. This archive makes no assertion about the
+review or acceptance of any proof by Prove2Me.

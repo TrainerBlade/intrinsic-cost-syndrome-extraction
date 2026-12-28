@@ -1,0 +1,39 @@
+import C3
+-- Adapted from Audit/Axioms.lean to include all C3 declarations.
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let kenv := env.toKernelEnv
+  let roots : List Name := [`IntrinsicCost, `Audit, `Definitions, `C3]
+  let mut stack : Array Name := #[]
+  let mut modules : Nat := 0
+  for i in [0:env.header.moduleNames.size] do
+    if roots.contains env.header.moduleNames[i]!.getRoot then
+      logInfo m!"CHECKED_MODULE {env.header.moduleNames[i]!}"
+      modules := modules + 1
+      for c in env.header.moduleData[i]!.constNames do
+        if (kenv.find? c).any (·.isUnsafe) then throwError "unsafe declaration {c}"
+        stack := stack.push c
+  let own := stack.size
+  let mut seen : NameHashSet := {}
+  let mut axioms : Array Name := #[]
+  let mut theorems : Nat := 0
+  while !stack.isEmpty do
+    let c := stack.back!
+    stack := stack.pop
+    if seen.contains c then continue
+    seen := seen.insert c
+    let some info := kenv.find? c | throwError "unknown constant {c}"
+    stack := stack ++ info.type.getUsedConstants
+    match info with
+    | .axiomInfo _ => axioms := axioms.push c
+    | .defnInfo v => stack := stack ++ v.value.getUsedConstants
+    | .thmInfo v => theorems := theorems + 1; stack := stack ++ v.value.getUsedConstants
+    | .opaqueInfo v => stack := stack ++ v.value.getUsedConstants
+    | .inductInfo v => stack := stack ++ v.ctors.toArray
+    | _ => pure ()
+  let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+  let bad := axioms.filter fun a => !allowed.contains a
+  unless bad.isEmpty do throwError "unexpected axioms: {bad}"
+  logInfo m!"{own} declarations in {modules} project modules; {seen.size} declarations reached, {theorems} of them theorems with their proofs; axioms used: {axioms.qsort Name.lt}"
